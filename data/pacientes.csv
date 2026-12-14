@@ -1,0 +1,124 @@
+DEM01,DEM02,DEM03,DEM04,DEM05,DEM07,DIA01,DIA02,DIA03,DIA07,DIA08,DIA13,DIA16,DIA18,TRA01,TRA02,TRA03,TRA04,TRA05,TRA06,TRA07
+PX-001,Hospital ficticio A,España,64,Hombre,29-11-2025,Confirmado,25-11-2025,07-2022,Mixta,Clásica,N0,IB,5,Corticoides tópicos; PUVA,MIFUGEL,Monoterapia,1 vez al día,06-12-2025,,Sigue activo
+PX-002,Hospital ficticio A,España,67,Mujer,21-01-2026,Confirmado,05-01-2026,12-2016,Placa,Clásica,N0,IA,4,Corticoides tópicos,MIFUGEL,Monoterapia,Cada 2 días,26-01-2026,,Sigue activo
+PX-003,Hospital ficticio A,España,68,Mujer,14-11-2025,Confirmado,05-11-2025,07-2024,Placa,Foliculotropa,N0,IB,5,Corticoides tópicos,MIFUGEL,Con corticoide,1 vez al día,16-11-2025,04-08-2026,Remisión
+PX-004,Hospital ficticio B,España,52,Hombre,09-05-2026,Confirmado,17-04-2026,05-2024,Mancha (patch),Clásica,N0,IB,5,Corticoides tópicos; PUVA,MIFUGEL,Monoterapia,1 vez al día,09-05-2026,,Sigue activo
+PX-005,Hospital ficticio B,España,32,Hombre,20-01-2026,Confirmado,28-12-2025,07-2023,Mancha (patch),Clásica,N0,IA,4,Corticoides tópicos,MIFUGEL,Monoterapia,1 vez al día,20-01-2026,,Sigue activo
+PX-006,Hospital ficticio B,España,73,Hombre,05-02-2026,Confirmado,02-02-2026,12-2020,Placa,Clásica,Nx,IIA,4,Corticoides tópicos,MIFUGEL,Monoterapia,1 vez al día,09-02-2026,,Sigue activo
+PX-007,Hospital ficticio C,España,50,Hombre,13-06-2026,Confirmado,18-05-2026,10-2022,Placa,Clásica,N1,IIA,3,Corticoides tópicos; PUVA,PUVA,,,17-06-2026,,Sigue activo
+PX-008,Hospital ficticio B,España,78,Hombre,26-05-2026,Confirmado,17-05-2026,01-2024,Mixta,Clásica,N0,IB,4,Corticoides tópicos,Corticoides tópicos,,,29-05-2026,,Sigue activo
+PX-009,Hospital ficticio A,España,60,Hombre,19-04-2026,Confirmado,08-04-2026,07-2019,Mixta,Clásica,N1,IIA,5,Corticoides tópicos,MIFUGEL,Con fototerapia,1 vez al día,19-04-2026,,Sigue activo
+PX-010,Hospital ficticio A,España,42,Hombre,01-09-2025,Confirmado,22-08-2025,03-2024,Placa,Clásica,N0,IB,3,Corticoides tópicos; UVB de banda estrecha,MIFUGEL,Con corticoide,1 vez al día,08-09-2025,20-05-2026,Decisión del paciente o abandono
+PX-011,Hospital ficticio A,España,57,Hombre,28-12-2025,Confirmado,09-12-2025,04-2021,Placa,Foliculotropa,N0,IB,6,Corticoides tópicos; PUVA,PUVA,,,30-12-2025,,Sigue activo
+PX-012,Hospital ficticio A,España,44,Hombre,11-11-2025,Confirmado,21-10-2025,02-2024,Mancha (patch),Clásica,N0,IA,3,Corticoides tópicos; PUVA,MIFUGEL,Monoterapia,1 vez al día,13-11-2025,01-08-2026,Decisión del paciente o abandono
+PX-013,Hospital ficticio B,España,67,Hombre,24-09-2025,Confirmado,20-09-2025,06-2023,Mancha (patch),Clásica,N0,IB,5,Corticoides tópicos; PUVA,MIFUGEL,Con corticoide,Cada 2 días,26-09-2025,,Sigue activo
+PX-014,Hospital ficticio A,España,69,Mujer,15-01-2026,Confirmado,09-01-2026,06-2020,Mixta,Foliculotropa,N0,IB,4,Corticoides tópicos; PUVA,MIFUGEL,Monoterapia,1 vez al día,17-01-2026,,Sigue activo
+PX-015,Hospital ficticio B,España,77,Hombre,23-04-2026,Confirmado,15-04-2026,09-2024,Mixta,Clásica,N1,IIA,5,Corticoides tópicos,MIFUGEL,Monoterapia,1 vez al día,28-04-2026,,Sigue activo
+PX-016,Hospital ficticio A,España,44,Hombre,10-12-2025,Confirmado,10-12-2025,12-2024,Mancha (patch),Clásica,N0,IB,4,Corticoides tópicos,MIFUGEL,Monoterapia,1 vez al día,17-12-2025,,Sigue activo
+PX-017,Hospital ficticio A,España,45,Hombre,02-12-2025,Confirmado,05-11-2025,02-2025,Mancha (patch),Clásica,N0,IA,6,Corticoides tópicos,PUVA,,,07-12-2025,23-10-2026,Decisión del paciente o abandono
+PX-018,Hospital ficticio A,España,68,Mujer,25-02-2026,Confirmado,13-02-2026,03-2024,Mancha (patch),Clásica,N0,IA,3,Corticoides tópicos,MIFUGEL,Monoterapia,1 vez al día,03-03-2026,,Sigue activo
+PX-019,Hospital ficticio B,España,70,Mujer,02-11-2025,Confirmado,23-10-2025,08-2018,Mancha (patch),Clásica,N0,IA,4,Ninguno,MIFUGEL,Monoterapia,1 vez al día,07-11-2025,23-12-2025,Toxicidad cutánea
+PX-020,Hospital ficticio A,España,64,Mujer,07-09-2025,Confirmado,28-08-2025,08-2023,Placa,Clásica,N0,IB,5,Corticoides tópicos,MIFUGEL,Monoterapia,1 vez al día,08-09-2025,,Sigue activo
+PX-021,Hospital ficticio B,España,61,Hombre,13-09-2025,Confirmado,08-09-2025,03-2021,Mancha (patch),Otra,N0,IB,5,Corticoides tópicos; PUVA,MIFUGEL,Monoterapia,1 vez al día,14-09-2025,,Sigue activo
+PX-022,Hospital ficticio A,España,43,Hombre,08-05-2026,Confirmado,10-04-2026,09-2022,Mancha (patch),Clásica,N0,IB,3,Ninguno,MIFUGEL,Con fototerapia,1 vez al día,10-05-2026,,Sigue activo
+PX-023,Hospital ficticio B,España,41,Hombre,15-02-2026,Confirmado,10-02-2026,12-2021,Mancha (patch),Clásica,N0,IB,5,Corticoides tópicos; PUVA,MIFUGEL,Con fototerapia,1 vez al día,20-02-2026,08-06-2026,Toxicidad cutánea
+PX-024,Hospital ficticio A,España,58,Hombre,25-01-2026,Confirmado,29-12-2025,02-2023,Mixta,Clásica,N0,IB,5,Ninguno,MIFUGEL,Con fototerapia,1 vez al día,28-01-2026,,Sigue activo
+PX-025,Hospital ficticio B,España,55,Mujer,26-09-2025,Confirmado,02-09-2025,06-2024,Mancha (patch),Clásica,N0,IA,4,Corticoides tópicos,MIFUGEL,Con fototerapia,1 vez al día,02-10-2025,03-12-2025,Toxicidad cutánea
+PX-026,Hospital ficticio B,España,75,Hombre,28-11-2025,Confirmado,23-11-2025,03-2020,Tumor,Clásica,N1,IIB,4,Corticoides tópicos,MIFUGEL,Con sistémico,Cada 2 días,01-12-2025,,Sigue activo
+PX-027,Hospital ficticio B,España,60,Mujer,08-06-2026,Confirmado,27-05-2026,06-2021,Placa,Clásica,N0,IB,6,Corticoides tópicos,MIFUGEL,Con fototerapia,1 vez al día,13-06-2026,,Sigue activo
+PX-028,Hospital ficticio B,España,72,Mujer,10-10-2025,Confirmado,28-09-2025,11-2023,Mixta,Clásica,N1,IIA,5,Corticoides tópicos; PUVA,MIFUGEL,Monoterapia,1 vez al día,10-10-2025,,Sigue activo
+PX-029,Hospital ficticio B,España,58,Hombre,29-04-2026,Confirmado,29-04-2026,03-2024,Mancha (patch),Clásica,N0,IA,5,Corticoides tópicos; PUVA,MIFUGEL,Monoterapia,1 vez al día,29-04-2026,,Sigue activo
+PX-030,Hospital ficticio B,España,56,Hombre,21-11-2025,Confirmado,20-11-2025,06-2024,Mancha (patch),Clásica,N0,IA,4,Corticoides tópicos; UVB de banda estrecha,MIFUGEL,Monoterapia,1 vez al día,28-11-2025,,Sigue activo
+PX-031,Hospital ficticio B,España,58,Hombre,07-12-2025,Confirmado,12-11-2025,11-2023,Mancha (patch),Clásica,N0,IB,3,Corticoides tópicos,MIFUGEL,Monoterapia,1 vez al día,09-12-2025,,Sigue activo
+PX-032,Hospital ficticio A,España,71,Hombre,30-01-2026,Confirmado,02-01-2026,06-2023,Tumor,Clásica,N1,IVA1,3,Corticoides tópicos; UVB de banda estrecha,MIFUGEL,Con sistémico,1 vez al día,01-02-2026,29-04-2026,Toxicidad cutánea
+PX-033,Hospital ficticio B,España,78,Mujer,13-05-2026,Confirmado,03-05-2026,06-2024,Placa,Clásica,N0,IA,3,Corticoides tópicos; UVB de banda estrecha,PUVA,,,18-05-2026,,Sigue activo
+PX-034,Hospital ficticio C,España,68,Hombre,20-10-2025,Confirmado,16-10-2025,12-2022,Mancha (patch),Clásica,N0,IA,5,Corticoides tópicos; PUVA,MIFUGEL,Monoterapia,1 vez al día,22-10-2025,07-09-2026,Falta de respuesta
+PX-035,Hospital ficticio B,España,62,Hombre,22-05-2026,Confirmado,14-05-2026,02-2024,Mixta,Clásica,N0,IB,4,Corticoides tópicos,MIFUGEL,Monoterapia,1 vez al día,23-05-2026,,Sigue activo
+PX-036,Hospital ficticio A,España,57,Mujer,10-04-2026,Confirmado,29-03-2026,10-2022,Mixta,Clásica,N1,IIA,4,Corticoides tópicos,Corticoides tópicos,,,11-04-2026,,Sigue activo
+PX-037,Hospital ficticio A,España,74,Hombre,27-04-2026,Confirmado,16-04-2026,03-2025,Mixta,Clásica,Nx,IIA,6,Corticoides tópicos,Corticoides tópicos,,,28-04-2026,,Sigue activo
+PX-038,Hospital ficticio A,España,67,Hombre,05-11-2025,Confirmado,08-10-2025,03-2023,Mixta,Clásica,N0,IB,4,Corticoides tópicos,MIFUGEL,Monoterapia,1 vez al día,09-11-2025,,Sigue activo
+PX-039,Hospital ficticio C,España,76,Mujer,02-11-2025,Confirmado,24-10-2025,07-2022,Mancha (patch),Clásica,N0,IA,4,Corticoides tópicos; UVB de banda estrecha,PUVA,,,07-11-2025,,Sigue activo
+PX-040,Hospital ficticio C,España,65,Hombre,27-10-2025,Confirmado,04-10-2025,05-2023,Mancha (patch),Clásica,N0,IA,4,Corticoides tópicos,MIFUGEL,Con corticoide,1 vez al día,30-10-2025,,Sigue activo
+PX-041,Hospital ficticio B,España,56,Hombre,21-12-2025,Confirmado,05-12-2025,10-2022,Mixta,Clásica,Nx,IIA,5,Corticoides tópicos; PUVA,MIFUGEL,Monoterapia,1 vez al día,28-12-2025,14-07-2026,Falta de respuesta
+PX-042,Hospital ficticio C,España,48,Hombre,15-06-2026,Confirmado,08-06-2026,11-2024,Eritrodermia,Clásica,N0,IIIA,5,Corticoides tópicos; UVB de banda estrecha,MIFUGEL,Con sistémico,Cada 2 días,17-06-2026,26-08-2026,Toxicidad cutánea
+PX-043,Hospital ficticio A,España,60,Hombre,27-10-2025,Confirmado,14-10-2025,07-2024,Placa,Clásica,Nx,IIA,5,Ninguno,UVB de banda estrecha,,,30-10-2025,,Sigue activo
+PX-044,Hospital ficticio C,España,71,Hombre,09-05-2026,Confirmado,07-05-2026,11-2024,Mancha (patch),Clásica,N0,IA,4,Corticoides tópicos; PUVA,UVB de banda estrecha,,,11-05-2026,,Sigue activo
+PX-045,Hospital ficticio C,España,45,Hombre,13-03-2026,Confirmado,10-03-2026,01-2022,Mancha (patch),Clásica,N0,IA,4,Corticoides tópicos; UVB de banda estrecha,MIFUGEL,Monoterapia,1 vez al día,14-03-2026,,Sigue activo
+PX-046,Hospital ficticio D,Portugal,42,Hombre,02-02-2026,Confirmado,21-01-2026,04-2024,Eritrodermia,Clásica,N1,IIIA,6,Corticoides tópicos,PUVA,,,02-02-2026,,Sigue activo
+PX-047,Hospital ficticio E,Portugal,72,Mujer,12-01-2026,Confirmado,30-12-2025,02-2023,Mixta,Clásica,N1,IIA,6,Corticoides tópicos,PUVA,,,17-01-2026,,Sigue activo
+PX-048,Hospital ficticio D,Portugal,61,Mujer,03-01-2026,Confirmado,22-12-2025,10-2024,Placa,Clásica,N0,IB,5,Corticoides tópicos,PUVA,,,07-01-2026,13-07-2026,Remisión
+PX-049,Hospital ficticio E,Portugal,66,Mujer,25-05-2026,Confirmado,26-04-2026,07-2021,Mixta,Foliculotropa,N0,IA,5,Corticoides tópicos,UVB de banda estrecha,,,27-05-2026,,Sigue activo
+PX-050,Hospital ficticio D,Portugal,67,Mujer,11-03-2026,Confirmado,01-03-2026,12-2022,Eritrodermia,Clásica,N1,IVA1,4,Corticoides tópicos; PUVA,PUVA,,,16-03-2026,,Sigue activo
+PX-051,Hospital ficticio E,Portugal,78,Hombre,30-09-2025,Confirmado,21-09-2025,04-2023,Mixta,Clásica,N1,IIA,4,Corticoides tópicos,Corticoides tópicos,,,05-10-2025,,Sigue activo
+PX-052,Hospital ficticio E,Portugal,44,Hombre,22-12-2025,Confirmado,08-12-2025,12-2023,Mixta,Clásica,N0,IB,4,Corticoides tópicos,PUVA,,,28-12-2025,,Sigue activo
+PX-053,Hospital ficticio D,Portugal,83,Hombre,28-03-2026,Confirmado,15-03-2026,06-2025,Mancha (patch),Clásica,N0,IA,5,Corticoides tópicos; UVB de banda estrecha,Corticoides tópicos,,,28-03-2026,,Sigue activo
+PX-054,Hospital ficticio D,Portugal,67,Mujer,16-04-2026,Confirmado,26-03-2026,01-2024,Eritrodermia,Foliculotropa,N1,IVA1,4,Corticoides tópicos,UVB de banda estrecha,,,19-04-2026,,Sigue activo
+PX-055,Hospital ficticio D,Portugal,66,Hombre,25-04-2026,Confirmado,16-04-2026,04-2021,Mancha (patch),Clásica,N0,IA,6,Corticoides tópicos,Corticoides tópicos,,,02-05-2026,,Sigue activo
+PX-056,Hospital ficticio E,Portugal,86,Hombre,12-10-2025,Confirmado,12-10-2025,01-2024,Placa,Clásica,N0,IB,4,Corticoides tópicos,Corticoides tópicos,,,13-10-2025,,Sigue activo
+PX-057,Hospital ficticio D,Portugal,43,Mujer,22-02-2026,Confirmado,11-02-2026,10-2024,Placa,Clásica,N0,IA,4,Corticoides tópicos; UVB de banda estrecha,PUVA,,,01-03-2026,04-06-2026,Falta de respuesta
+PX-058,Hospital ficticio D,Portugal,59,Hombre,16-09-2025,Confirmado,09-09-2025,10-2023,Tumor,Clásica,N0,IIB,5,Corticoides tópicos,PUVA,,,16-09-2025,,Sigue activo
+PX-059,Hospital ficticio D,Portugal,57,Hombre,16-02-2026,Confirmado,10-02-2026,07-2022,Mancha (patch),Clásica,N0,IA,5,Corticoides tópicos,PUVA,,,21-02-2026,14-11-2026,Remisión
+PX-060,Hospital ficticio E,Portugal,48,Hombre,17-03-2026,Confirmado,10-03-2026,05-2025,Placa,Clásica,N0,IB,5,Corticoides tópicos,UVB de banda estrecha,,,20-03-2026,,Sigue activo
+PX-061,Hospital ficticio D,Portugal,39,Mujer,16-09-2025,Confirmado,08-01-2026,03-2024,Eritrodermia,Clásica,N1,IIIA,4,Corticoides tópicos,PUVA,,,20-01-2026,,Sigue activo
+PX-062,Hospital ficticio D,Portugal,70,Hombre,05-09-2025,Confirmado,15-11-2025,12-2022,Mixta,Clásica,N1,IIA,4,Corticoides tópicos,PUVA,,,03-12-2025,,Sigue activo
+PX-063,Hospital ficticio E,Portugal,60,Mujer,02-08-2025,Confirmado,27-11-2025,09-2024,Placa,Clásica,N0,IB,5,Corticoides tópicos,PUVA,,,13-12-2025,18-06-2026,Remisión
+PX-064,Hospital ficticio D,Portugal,68,Mujer,25-01-2026,Confirmado,16-03-2026,05-2021,Mixta,Foliculotropa,N0,IA,6,Corticoides tópicos,UVB de banda estrecha,,,16-04-2026,,Sigue activo
+PX-065,Hospital ficticio E,Portugal,61,Mujer,11-03-2026,Confirmado,01-03-2026,12-2022,Eritrodermia,Clásica,N1,IVA1,5,Corticoides tópicos; PUVA,PUVA,,,16-03-2026,,Sigue activo
+PX-066,Hospital ficticio E,Portugal,73,Mujer,15-06-2025,Confirmado,01-09-2025,03-2023,Mixta,Clásica,N1,IIA,6,Corticoides tópicos,Corticoides tópicos,,,15-09-2025,,Sigue activo
+PX-067,Hospital ficticio E,Portugal,46,Hombre,10-12-2025,Confirmado,26-11-2025,11-2023,Mixta,Clásica,N0,IB,6,Corticoides tópicos,PUVA,,,16-12-2025,,Sigue activo
+PX-068,Hospital ficticio D,Portugal,88,Mujer,28-03-2026,Confirmado,15-03-2026,06-2025,Mancha (patch),Clásica,N0,IA,4,Corticoides tópicos; UVB de banda estrecha,Corticoides tópicos,,,28-03-2026,,Sigue activo
+PX-069,Hospital ficticio D,Portugal,71,Mujer,15-11-2025,Confirmado,23-02-2026,12-2023,Eritrodermia,Foliculotropa,N1,IVA1,5,Corticoides tópicos,UVB de banda estrecha,,,19-03-2026,,Sigue activo
+PX-070,Hospital ficticio E,Portugal,70,Mujer,14-04-2026,Confirmado,05-04-2026,03-2021,Mancha (patch),Clásica,N0,IA,4,Corticoides tópicos,Corticoides tópicos,,,21-04-2026,,Sigue activo
+PX-071,Hospital ficticio D,Portugal,80,Hombre,29-06-2025,Confirmado,04-10-2025,12-2023,Placa,Clásica,N0,IB,4,Corticoides tópicos,Corticoides tópicos,,,05-10-2025,,Sigue activo
+PX-072,Hospital ficticio E,Portugal,48,Mujer,31-01-2026,Confirmado,20-01-2026,09-2024,Placa,Clásica,N0,IA,3,Corticoides tópicos; UVB de banda estrecha,PUVA,,,07-02-2026,13-05-2026,Falta de respuesta
+PX-073,Hospital ficticio D,Portugal,57,Mujer,02-09-2025,Confirmado,26-08-2025,09-2023,Tumor,Clásica,N0,IIB,4,Corticoides tópicos,PUVA,,,02-09-2025,,Sigue activo
+PX-074,Hospital ficticio E,Portugal,58,Hombre,04-12-2025,Confirmado,10-02-2026,07-2022,Mancha (patch),Clásica,N0,IA,4,Corticoides tópicos,PUVA,,,21-02-2026,14-11-2026,Remisión
+PX-075,Hospital ficticio D,Portugal,53,Mujer,23-01-2026,Confirmado,24-02-2026,04-2025,Placa,Clásica,N0,IB,5,Corticoides tópicos,UVB de banda estrecha,,,06-03-2026,,Sigue activo
+PX-076,Hospital ficticio D,Portugal,45,Hombre,20-11-2025,Confirmado,04-01-2026,03-2024,Eritrodermia,Clásica,N1,IIIA,4,Corticoides tópicos,PUVA,,,16-01-2026,,Sigue activo
+PX-077,Hospital ficticio E,Portugal,68,Hombre,30-11-2025,Confirmado,23-01-2026,02-2023,Mixta,Clásica,N1,IIA,4,Corticoides tópicos,PUVA,,,10-02-2026,,Sigue activo
+PX-078,Hospital ficticio E,Portugal,64,Hombre,17-08-2025,Confirmado,15-11-2025,08-2024,Placa,Clásica,N0,IB,5,Corticoides tópicos,PUVA,,,01-12-2025,06-06-2026,Remisión
+PX-079,Hospital ficticio E,Portugal,68,Mujer,18-01-2026,Confirmado,22-03-2026,05-2021,Mixta,Foliculotropa,N0,IA,6,Corticoides tópicos,UVB de banda estrecha,,,22-04-2026,,Sigue activo
+PX-080,Hospital ficticio D,Portugal,67,Hombre,18-02-2026,Confirmado,08-02-2026,11-2022,Eritrodermia,Clásica,N1,IVA1,4,Corticoides tópicos; PUVA,PUVA,,,23-02-2026,,Sigue activo
+PX-081,Hospital ficticio D,Portugal,80,Mujer,01-08-2025,Confirmado,25-09-2025,04-2023,Mixta,Clásica,N1,IIA,4,Corticoides tópicos,Corticoides tópicos,,,09-10-2025,,Sigue activo
+PX-082,Hospital ficticio E,Portugal,47,Hombre,06-10-2025,Confirmado,08-11-2025,11-2023,Mixta,Clásica,N0,IB,4,Corticoides tópicos,PUVA,,,28-11-2025,,Sigue activo
+PX-083,Hospital ficticio D,Portugal,85,Mujer,09-02-2026,Confirmado,27-02-2026,05-2025,Mancha (patch),Clásica,N0,IA,4,Corticoides tópicos; UVB de banda estrecha,Corticoides tópicos,,,12-03-2026,,Sigue activo
+PX-084,Hospital ficticio D,Portugal,68,Hombre,04-03-2026,Confirmado,11-02-2026,11-2023,Eritrodermia,Foliculotropa,N1,IVA1,5,Corticoides tópicos,UVB de banda estrecha,,,07-03-2026,,Sigue activo
+PX-085,Hospital ficticio D,Portugal,72,Hombre,28-01-2026,Confirmado,03-03-2026,02-2021,Mancha (patch),Clásica,N0,IA,3,Corticoides tópicos,Corticoides tópicos,,,19-03-2026,,Sigue activo
+PX-086,Hospital ficticio D,Portugal,86,Mujer,28-09-2025,Confirmado,04-11-2025,01-2024,Placa,Clásica,N0,IB,4,Corticoides tópicos,Corticoides tópicos,,,05-11-2025,,Sigue activo
+PX-087,Hospital ficticio E,Portugal,41,Mujer,23-12-2025,Confirmado,28-01-2026,09-2024,Placa,Clásica,N0,IA,4,Corticoides tópicos; UVB de banda estrecha,PUVA,,,15-02-2026,21-05-2026,Falta de respuesta
+PX-088,Hospital ficticio E,Portugal,54,Hombre,20-06-2025,Confirmado,02-08-2025,08-2023,Tumor,Clásica,N0,IIB,5,Corticoides tópicos,PUVA,,,09-08-2025,,Sigue activo
+PX-089,Hospital ficticio D,Portugal,51,Mujer,12-02-2026,Confirmado,06-02-2026,06-2022,Mancha (patch),Clásica,N0,IA,5,Corticoides tópicos,PUVA,,,17-02-2026,10-11-2026,Remisión
+PX-090,Hospital ficticio D,Portugal,43,Mujer,06-12-2025,Confirmado,01-03-2026,04-2025,Placa,Clásica,N0,IB,6,Corticoides tópicos,UVB de banda estrecha,,,11-03-2026,,Sigue activo
+PX-091,Hospital ficticio A,España,45,Mujer,25-03-2026,Confirmado,20-04-2026,09-2022,Placa,Clásica,N1,IIA,5,Corticoides tópicos; PUVA,PUVA,,,20-05-2026,,Sigue activo
+PX-092,Hospital ficticio C,España,84,Hombre,30-12-2025,Confirmado,05-04-2026,11-2023,Mixta,Clásica,N0,IB,5,Corticoides tópicos,Corticoides tópicos,,,17-04-2026,,Sigue activo
+PX-093,Hospital ficticio B,España,56,Hombre,15-10-2025,Confirmado,01-12-2025,03-2021,Placa,Foliculotropa,N0,IB,3,Corticoides tópicos; PUVA,PUVA,,,22-12-2025,,Sigue activo
+PX-094,Hospital ficticio A,España,39,Hombre,26-09-2025,Confirmado,09-11-2025,02-2025,Mancha (patch),Clásica,N0,IA,5,Corticoides tópicos,PUVA,,,11-12-2025,27-10-2026,Decisión del paciente o abandono
+PX-095,Hospital ficticio B,España,77,Mujer,30-01-2026,Confirmado,01-05-2026,05-2024,Placa,Clásica,N0,IA,6,Corticoides tópicos; UVB de banda estrecha,PUVA,,,16-05-2026,,Sigue activo
+PX-096,Hospital ficticio B,España,61,Hombre,30-11-2025,Confirmado,11-03-2026,09-2022,Mixta,Clásica,N1,IIA,4,Corticoides tópicos,Corticoides tópicos,,,24-03-2026,,Sigue activo
+PX-097,Hospital ficticio B,España,68,Mujer,01-03-2026,Confirmado,18-03-2026,01-2025,Mixta,Clásica,Nx,IIA,6,Corticoides tópicos,Corticoides tópicos,,,30-03-2026,,Sigue activo
+PX-098,Hospital ficticio A,España,74,Mujer,01-09-2025,Confirmado,25-10-2025,07-2022,Mancha (patch),Clásica,N0,IA,5,Corticoides tópicos; UVB de banda estrecha,PUVA,,,08-11-2025,,Sigue activo
+PX-099,Hospital ficticio C,España,55,Hombre,24-09-2025,Confirmado,11-09-2025,05-2024,Placa,Clásica,Nx,IIA,4,Ninguno,UVB de banda estrecha,,,27-09-2025,,Sigue activo
+PX-100,Hospital ficticio C,España,75,Mujer,08-04-2026,Confirmado,25-04-2026,10-2024,Mancha (patch),Clásica,N0,IA,3,Corticoides tópicos; PUVA,UVB de banda estrecha,,,29-04-2026,,Sigue activo
+PX-101,Hospital ficticio A,España,48,Mujer,26-09-2025,Confirmado,02-01-2026,03-2024,Eritrodermia,Clásica,N1,IIIA,6,Corticoides tópicos,PUVA,,,14-01-2026,,Sigue activo
+PX-102,Hospital ficticio C,España,76,Mujer,03-10-2025,Confirmado,18-11-2025,12-2022,Mixta,Clásica,N1,IIA,5,Corticoides tópicos,PUVA,,,06-12-2025,,Sigue activo
+PX-103,Hospital ficticio B,España,59,Mujer,24-10-2025,Confirmado,24-11-2025,09-2024,Placa,Clásica,N0,IB,6,Corticoides tópicos,PUVA,,,10-12-2025,15-06-2026,Remisión
+PX-104,Hospital ficticio C,España,64,Mujer,17-01-2026,Confirmado,22-04-2026,06-2021,Mixta,Foliculotropa,N0,IA,6,Corticoides tópicos,UVB de banda estrecha,,,23-05-2026,,Sigue activo
+PX-105,Hospital ficticio A,España,68,Hombre,04-12-2025,Confirmado,15-01-2026,10-2022,Eritrodermia,Clásica,N1,IVA1,6,Corticoides tópicos; PUVA,PUVA,,,30-01-2026,,Sigue activo
+PX-106,Hospital ficticio B,España,70,Hombre,09-11-2025,Confirmado,05-11-2025,06-2022,Mixta,Clásica,N0,IB,5,Corticoides tópicos; PUVA,MIFUGEL,Monoterapia,1 vez al día,16-11-2025,,Sigue activo
+PX-107,Hospital ficticio C,España,53,Mujer,17-04-2026,Confirmado,26-03-2026,04-2024,Mancha (patch),Clásica,N0,IB,5,Corticoides tópicos; PUVA,MIFUGEL,Monoterapia,1 vez al día,17-04-2026,,Sigue activo
+PX-108,Hospital ficticio A,España,59,Mujer,25-11-2025,Confirmado,20-03-2026,06-2019,Mixta,Clásica,N1,IIA,4,Corticoides tópicos,MIFUGEL,Con fototerapia,1 vez al día,31-03-2026,,Sigue activo
+PX-109,Hospital ficticio C,España,65,Hombre,12-05-2025,Confirmado,25-08-2025,05-2023,Mancha (patch),Clásica,N0,IB,5,Corticoides tópicos; PUVA,MIFUGEL,Con corticoide,Cada 2 días,31-08-2025,,Sigue activo
+PX-110,Hospital ficticio C,España,38,Mujer,08-10-2025,Confirmado,09-12-2025,11-2024,Mancha (patch),Clásica,N0,IB,4,Corticoides tópicos,MIFUGEL,Monoterapia,1 vez al día,16-12-2025,,Sigue activo
+PX-111,Hospital ficticio B,España,66,Mujer,31-05-2025,Confirmado,23-07-2025,06-2023,Placa,Clásica,N0,IB,6,Corticoides tópicos,MIFUGEL,Monoterapia,1 vez al día,03-08-2025,,Sigue activo
+PX-112,Hospital ficticio B,España,39,Mujer,10-11-2025,Confirmado,08-01-2026,10-2021,Mancha (patch),Clásica,N0,IB,4,Corticoides tópicos; PUVA,MIFUGEL,Con fototerapia,1 vez al día,18-01-2026,06-05-2026,Toxicidad cutánea
+PX-113,Hospital ficticio C,España,79,Mujer,11-09-2025,Confirmado,18-11-2025,02-2020,Tumor,Clásica,N1,IIB,3,Corticoides tópicos,MIFUGEL,Con sistémico,Cada 2 días,26-11-2025,,Sigue activo
+PX-114,Hospital ficticio B,España,60,Hombre,14-03-2026,Confirmado,17-04-2026,02-2024,Mancha (patch),Clásica,N0,IA,5,Corticoides tópicos; PUVA,MIFUGEL,Monoterapia,1 vez al día,17-04-2026,,Sigue activo
+PX-115,Hospital ficticio A,España,70,Hombre,02-11-2025,Confirmado,02-01-2026,06-2023,Tumor,Clásica,N1,IVA1,6,Corticoides tópicos; UVB de banda estrecha,MIFUGEL,Con sistémico,1 vez al día,01-02-2026,29-04-2026,Toxicidad cutánea
+PX-116,Hospital ficticio A,España,52,Mujer,19-10-2026,Sospecha,,07-2025,,,,,3,Otros tópicos,,,,,,
+PX-117,Hospital ficticio C,España,61,Mujer,20-08-2026,Sospecha,,05-2023,,,,,3,Corticoides tópicos,,,,,,
+PX-118,Hospital ficticio A,España,75,Hombre,06-11-2026,Sospecha,,10-2024,,,,,3,Corticoides tópicos,,,,,,
+PX-119,Hospital ficticio A,España,64,Mujer,03-08-2026,Sospecha,,07-2022,,,,,3,Corticoides tópicos,,,,,,
+PX-120,Hospital ficticio C,España,47,Hombre,31-08-2026,Sospecha,,08-2025,,,,,2,Ninguno,,,,,,
+PX-121,Hospital ficticio E,Portugal,48,Hombre,13-10-2026,Sospecha,,07-2024,,,,,,Otros tópicos,,,,,,
+PX-122,Hospital ficticio D,Portugal,41,Hombre,18-09-2026,Sospecha,,08-2024,,,,,4,Corticoides tópicos,,,,,,
+PX-123,Hospital ficticio D,Portugal,65,Mujer,18-10-2026,Sospecha,,04-2024,,,,,3,Ninguno,,,,,,

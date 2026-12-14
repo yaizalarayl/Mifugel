@@ -1,0 +1,11 @@
+parametro,valor,unidad,nota
+coste_consulta,100.0,€ por consulta,FICTICIO: sustituir por la tabla de costes unitarios (Guille)
+coste_prueba,60.0,€ por prueba,FICTICIO
+coste_urgencia,200.0,€ por atención en urgencias,FICTICIO
+coste_dia_ingreso,500.0,€ por día de hospitalización,FICTICIO
+coste_sesion_fototerapia,40.0,€ por sesión,FICTICIO
+coste_tubo_mifugel,900.0,€ por tubo,FICTICIO
+eq5d_decremento_nivel2,0.05,utilidad por dimensión,FICTICIO: no es la tarifa española ni la portuguesa
+eq5d_decremento_nivel3,0.1,utilidad por dimensión,FICTICIO
+eq5d_decremento_nivel4,0.2,utilidad por dimensión,FICTICIO
+eq5d_decremento_nivel5,0.3,utilidad por dimensión,FICTICIO

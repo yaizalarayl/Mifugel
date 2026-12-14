@@ -1,0 +1,47 @@
+consulta,DEM01,DEM02,motivo,variable,fecha_apertura,estado,fecha_cierre
+CQ-001,PX-011,Hospital ficticio A,fecha incompatible,SEG04,17-08-2026,abierta,
+CQ-002,PX-095,Hospital ficticio B,faltante,DIA06,13-10-2026,abierta,
+CQ-003,PX-036,Hospital ficticio A,faltante,CAS01,07-10-2026,resuelta,21-10-2026
+CQ-004,PX-083,Hospital ficticio D,faltante,TRA06,30-10-2026,resuelta,12-11-2026
+CQ-005,PX-014,Hospital ficticio A,fuera de rango,EFI02,29-09-2026,resuelta,06-10-2026
+CQ-006,PX-038,Hospital ficticio A,faltante,DIA03,22-08-2026,resuelta,26-08-2026
+CQ-007,PX-071,Hospital ficticio D,faltante,TRA05,02-10-2026,abierta,
+CQ-008,PX-113,Hospital ficticio C,faltante,ANA01,27-09-2026,abierta,
+CQ-009,PX-058,Hospital ficticio D,fuera de rango,DIA06,02-11-2026,resuelta,15-11-2026
+CQ-010,PX-056,Hospital ficticio E,faltante,DIA06,25-08-2026,resuelta,11-09-2026
+CQ-011,PX-092,Hospital ficticio C,faltante,SEG04,21-10-2026,resuelta,07-11-2026
+CQ-012,PX-010,Hospital ficticio A,faltante,DIA06,11-09-2026,resuelta,15-09-2026
+CQ-013,PX-067,Hospital ficticio E,faltante,CAS01,30-10-2026,abierta,
+CQ-014,PX-016,Hospital ficticio A,duplicado,CAS01,08-09-2026,abierta,
+CQ-015,PX-073,Hospital ficticio D,faltante,CAS01,19-08-2026,resuelta,04-09-2026
+CQ-016,PX-022,Hospital ficticio A,faltante,DIA06,17-09-2026,abierta,
+CQ-017,PX-090,Hospital ficticio D,faltante,ANA01,25-09-2026,abierta,
+CQ-018,PX-091,Hospital ficticio A,faltante,TRA05,27-10-2026,abierta,
+CQ-019,PX-040,Hospital ficticio C,fuera de rango,CAS01,12-11-2026,resuelta,15-11-2026
+CQ-020,PX-066,Hospital ficticio E,duplicado,ANA01,16-08-2026,abierta,
+CQ-021,PX-088,Hospital ficticio E,duplicado,DIA03,07-10-2026,abierta,
+CQ-022,PX-037,Hospital ficticio A,fecha incompatible,DIA06,15-09-2026,resuelta,29-09-2026
+CQ-023,PX-080,Hospital ficticio D,faltante,DIA03,21-10-2026,abierta,
+CQ-024,PX-075,Hospital ficticio D,duplicado,TRA06,09-10-2026,resuelta,19-10-2026
+CQ-025,PX-039,Hospital ficticio C,fecha incompatible,DIA03,27-10-2026,abierta,
+CQ-026,PX-106,Hospital ficticio B,duplicado,EFI02,26-07-2026,abierta,
+CQ-027,PX-076,Hospital ficticio D,fecha incompatible,TRA06,29-08-2026,abierta,
+CQ-028,PX-044,Hospital ficticio C,fuera de rango,DIA03,09-08-2026,abierta,
+CQ-029,PX-102,Hospital ficticio C,fecha incompatible,EFI02,30-08-2026,resuelta,17-09-2026
+CQ-030,PX-039,Hospital ficticio C,faltante,CAS01,20-10-2026,resuelta,29-10-2026
+CQ-031,PX-002,Hospital ficticio A,duplicado,TRA06,06-09-2026,resuelta,23-09-2026
+CQ-032,PX-049,Hospital ficticio E,faltante,CAS01,28-08-2026,resuelta,14-09-2026
+CQ-033,PX-037,Hospital ficticio A,faltante,DIA06,03-11-2026,resuelta,09-11-2026
+CQ-034,PX-071,Hospital ficticio D,fuera de rango,SEG04,18-08-2026,abierta,
+CQ-035,PX-061,Hospital ficticio D,faltante,CAS01,18-09-2026,abierta,
+CQ-036,PX-082,Hospital ficticio E,faltante,TRA06,01-11-2026,abierta,
+CQ-037,PX-003,Hospital ficticio A,faltante,SEG04,22-09-2026,resuelta,26-09-2026
+CQ-038,PX-038,Hospital ficticio A,faltante,DIA03,14-08-2026,abierta,
+CQ-039,PX-018,Hospital ficticio A,fuera de rango,TRA06,17-10-2026,resuelta,05-11-2026
+CQ-040,PX-053,Hospital ficticio D,faltante,TRA05,02-09-2026,resuelta,19-09-2026
+CQ-041,PX-091,Hospital ficticio A,fuera de rango,DIA03,05-11-2026,abierta,
+CQ-042,PX-088,Hospital ficticio E,fuera de rango,DIA06,24-08-2026,resuelta,28-08-2026
+CQ-043,PX-082,Hospital ficticio E,fuera de rango,EFI02,31-10-2026,resuelta,04-11-2026
+CQ-044,PX-094,Hospital ficticio A,faltante,EFI02,20-08-2026,abierta,
+CQ-045,PX-027,Hospital ficticio B,duplicado,DIA03,24-07-2026,resuelta,09-08-2026
+CQ-046,PX-077,Hospital ficticio E,faltante,DIA03,27-07-2026,resuelta,07-08-2026

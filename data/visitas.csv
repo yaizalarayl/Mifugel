@@ -1,0 +1,767 @@
+DEM01,EVO01,DIA07,DIA16,EVO02,EFI01,EFI03,EFI05,EFI06,SEG03,SEG04,SEG05,TRA09
+PX-001,29-11-2025,Mixta,IB,,11.6,15.6,,,,,,
+PX-001,12-01-2026,Mixta,IB,No,10.1,13.6,,,Ninguna,Grado 0,,
+PX-001,26-02-2026,Mixta,IB,No,7.6,10.3,Enfermedad estable,26-02-2026,Foliculitis o infección,Grado 1,Ninguna,
+PX-001,10-04-2026,Mixta,IB,No,6.4,8.7,,,Ninguna,Grado 0,,
+PX-001,20-05-2026,Mixta,IB,No,4.1,5.6,Respuesta parcial,20-05-2026,Ninguna,Grado 0,,
+PX-001,05-07-2026,Mixta,IB,No,4.2,5.7,,,Ninguna,Grado 0,,
+PX-001,17-08-2026,Mixta,IB,No,4.0,5.4,Respuesta parcial,17-08-2026,Ninguna,Grado 0,,
+PX-001,02-10-2026,Mixta,IB,No,4.4,5.9,,,Ninguna,Grado 0,,
+PX-001,14-11-2026,Mixta,IB,No,3.9,5.2,Respuesta parcial,14-11-2026,Ninguna,Grado 0,,
+PX-002,21-01-2026,Placa,IA,,2.4,3.3,,,,,,
+PX-002,08-03-2026,Placa,IA,No,2.2,3.0,,,Ninguna,Grado 0,,
+PX-002,17-04-2026,Placa,IA,No,2.0,2.7,Enfermedad estable,17-04-2026,Ninguna,Grado 0,,
+PX-002,04-06-2026,Placa,IA,No,2.5,3.4,,,Ninguna,Grado 0,,
+PX-002,20-07-2026,Placa,IA,No,2.4,3.3,Enfermedad estable,20-07-2026,Ninguna,Grado 0,,
+PX-002,05-09-2026,Placa,IA,No,2.6,3.5,,,Ninguna,Grado 0,,
+PX-002,22-10-2026,Placa,IA,No,2.2,3.0,Enfermedad estable,22-10-2026,Dermatitis irritativa,Grado 1,Ninguna,
+PX-003,14-11-2025,Placa,IB,,21.4,28.9,,,,,,
+PX-003,27-12-2025,Placa,IB,No,19.0,25.6,,,Ninguna,Grado 0,,
+PX-003,06-02-2026,Placa,IB,No,22.7,30.7,,,Ninguna,Grado 0,,
+PX-003,18-03-2026,Placa,IB,No,24.4,33.0,,,Ninguna,Grado 0,,
+PX-003,28-04-2026,Placa,IIB,Sí,25.9,35.0,Progresión,28-04-2026,Ninguna,Grado 0,,
+PX-003,15-06-2026,Placa,IIB,No,28.4,38.4,,,Ninguna,Grado 0,,
+PX-003,01-08-2026,Placa,IIB,Sí,30.1,40.7,Progresión,01-08-2026,Ninguna,Grado 0,,
+PX-003,12-09-2026,Placa,IIB,No,32.3,43.6,,,Ninguna,Grado 0,,
+PX-003,23-10-2026,Placa,IIB,Sí,39.6,53.4,Progresión,23-10-2026,Ninguna,Grado 0,,
+PX-004,09-05-2026,Mancha (patch),IB,,33.5,45.2,,,,,,
+PX-004,17-06-2026,Mancha (patch),IB,No,25.6,34.5,,,Ninguna,Grado 0,,
+PX-004,04-08-2026,Mancha (patch),IB,No,24.3,32.8,Enfermedad estable,04-08-2026,Dermatitis irritativa,Grado 3,Suspensión temporal,
+PX-004,16-09-2026,Mancha (patch),IB,No,16.5,22.3,,,Ninguna,Grado 0,,
+PX-004,30-10-2026,Mancha (patch),IB,No,11.4,15.4,Respuesta parcial,30-10-2026,Ninguna,Grado 0,,
+PX-005,20-01-2026,Mancha (patch),IA,,8.3,11.2,,,,,,
+PX-005,27-02-2026,Mancha (patch),IA,No,7.2,9.7,,,Foliculitis o infección,Grado 2,Reducción de frecuencia,
+PX-005,13-04-2026,Mancha (patch),IA,No,7.2,9.7,,,Dermatitis irritativa,Grado 1,Ninguna,
+PX-005,23-05-2026,Mancha (patch),IA,No,7.6,10.2,,,Dermatitis alérgica de contacto,Grado 1,Ninguna,
+PX-005,10-07-2026,Mancha (patch),IA,No,7.9,10.7,Enfermedad estable,10-07-2026,Ninguna,Grado 0,,
+PX-005,17-08-2026,Mancha (patch),IA,No,8.2,11.1,,,Dermatitis irritativa,Grado 2,Reducción de frecuencia,
+PX-005,02-10-2026,Mancha (patch),IA,No,7.7,10.4,Enfermedad estable,02-10-2026,Ninguna,Grado 0,,
+PX-006,05-02-2026,Placa,IIA,,18.1,24.5,,,,,,
+PX-006,17-03-2026,Placa,IIA,No,16.1,21.7,,,Ninguna,Grado 0,,
+PX-006,30-04-2026,Placa,IIA,No,15.2,20.5,,,Ninguna,Grado 0,,
+PX-006,11-06-2026,Placa,IIA,No,19.4,26.2,,,Dermatitis irritativa,Grado 1,Ninguna,
+PX-006,29-07-2026,Placa,IIA,No,17.3,23.3,Enfermedad estable,29-07-2026,Ninguna,Grado 0,,
+PX-006,08-09-2026,Placa,IIA,No,18.4,24.9,,,Ninguna,Grado 0,,
+PX-006,16-10-2026,Placa,IIA,No,18.6,25.1,Enfermedad estable,16-10-2026,Ninguna,Grado 0,,
+PX-007,13-06-2026,Placa,IIA,,27.4,37.0,,,,,,
+PX-007,28-07-2026,Placa,IIA,No,22.0,29.7,,,Ninguna,Grado 0,,16
+PX-007,13-09-2026,Placa,IIA,No,17.0,23.0,Enfermedad estable,13-09-2026,Ninguna,Grado 0,,17
+PX-007,29-10-2026,Placa,IIA,No,,19.3,,,Ninguna,Grado 0,,16
+PX-008,26-05-2026,Mixta,IB,,21.6,29.2,,,,,,
+PX-008,14-07-2026,Mixta,IB,No,19.0,25.7,,,Ninguna,Grado 0,,
+PX-008,30-08-2026,Mixta,IB,No,13.5,18.2,Enfermedad estable,30-08-2026,Ninguna,Grado 0,,
+PX-009,19-04-2026,Mixta,IIA,,25.0,33.8,,,,,,
+PX-009,06-06-2026,Mixta,IIA,No,27.3,36.8,,,Úlceras o ampollas,Grado 2,Reducción de frecuencia,17
+PX-009,18-07-2026,Mixta,IIA,No,29.3,39.5,Enfermedad estable,18-07-2026,Dermatitis alérgica de contacto,Grado 1,Ninguna,15
+PX-009,28-08-2026,Mixta,IIA,No,27.8,37.5,,,Ninguna,Grado 0,,15
+PX-009,13-10-2026,Mixta,IIA,No,24.8,33.5,Enfermedad estable,13-10-2026,Ninguna,Grado 0,,16
+PX-010,01-09-2025,Placa,IB,,12.1,16.4,,,,,,
+PX-010,18-10-2025,Placa,IB,No,11.0,14.9,,,Dermatitis irritativa,Grado 2,Reducción de frecuencia,
+PX-010,06-12-2025,Placa,IIB,Sí,13.9,18.8,Progresión,06-12-2025,Ninguna,Grado 0,,
+PX-010,16-01-2026,Placa,IIB,No,13.7,18.5,,,Ninguna,Grado 0,,
+PX-010,27-02-2026,Placa,IIB,Sí,15.4,20.8,Progresión,27-02-2026,Ninguna,Grado 0,,
+PX-010,07-04-2026,Placa,IIB,No,16.2,21.9,,,Dermatitis alérgica de contacto,Grado 2,Reducción de frecuencia,
+PX-010,22-05-2026,Placa,IIB,Sí,18.7,25.3,Progresión,22-05-2026,Ninguna,Grado 0,,
+PX-010,07-07-2026,Placa,IIB,No,19.3,26.0,,,Ninguna,Grado 0,,
+PX-010,20-08-2026,Placa,IIB,Sí,19.2,25.9,Progresión,20-08-2026,Ninguna,Grado 0,,
+PX-010,29-09-2026,Placa,IIB,No,22.4,30.2,,,Ninguna,Grado 0,,
+PX-010,07-11-2026,Placa,IIB,Sí,21.6,29.1,Progresión,07-11-2026,Foliculitis o infección,Grado 1,Ninguna,
+PX-011,28-12-2025,Placa,IB,,37.9,51.1,,,,,,
+PX-011,04-02-2026,Placa,IB,No,33.5,45.2,,,Ninguna,Grado 0,,14
+PX-011,24-03-2026,Placa,IB,No,28.7,38.8,Enfermedad estable,24-03-2026,Ninguna,Grado 0,,17
+PX-011,04-05-2026,Placa,IB,No,20.1,27.1,,,Ninguna,Grado 0,,15
+PX-011,13-06-2026,Placa,IB,No,14.4,19.4,Respuesta parcial,13-06-2026,Dermatitis irritativa,Grado 1,Ninguna,14
+PX-011,22-07-2026,Placa,IB,No,13.6,18.3,,,Ninguna,Grado 0,,14
+PX-011,07-09-2026,Placa,IB,No,13.9,18.7,Respuesta parcial,07-09-2026,Ninguna,Grado 0,,17
+PX-011,17-10-2026,Placa,IB,No,12.4,16.8,,,Ninguna,Grado 0,,14
+PX-012,11-11-2025,Mancha (patch),IA,,4.6,6.2,,,,,,
+PX-012,21-12-2025,Mancha (patch),IA,No,4.0,5.4,,,Ninguna,Grado 0,,
+PX-012,05-02-2026,Mancha (patch),IA,No,4.6,6.2,Enfermedad estable,05-02-2026,Ninguna,Grado 0,,
+PX-012,24-03-2026,Mancha (patch),IA,No,4.7,6.3,,,Ninguna,Grado 0,,
+PX-012,04-05-2026,Mancha (patch),IA,No,4.2,5.7,Enfermedad estable,04-05-2026,Ninguna,Grado 0,,
+PX-012,12-06-2026,Mancha (patch),IA,No,5.1,6.9,,,Ninguna,Grado 0,,
+PX-012,27-07-2026,Mancha (patch),IA,No,4.5,6.1,Enfermedad estable,27-07-2026,Ninguna,Grado 0,,
+PX-012,25-10-2026,Mancha (patch),IA,No,4.7,6.4,,,Ninguna,Grado 0,,
+PX-013,24-09-2025,Mancha (patch),IB,,30.1,40.6,,,,,,
+PX-013,12-11-2025,Mancha (patch),IB,No,34.4,46.5,,,Ninguna,Grado 0,,
+PX-013,29-12-2025,Mancha (patch),IB,No,27.3,36.9,Enfermedad estable,29-12-2025,Ninguna,Grado 0,,
+PX-013,15-02-2026,Mancha (patch),IB,No,29.1,39.3,,,Ninguna,Grado 0,,
+PX-013,04-04-2026,Mancha (patch),IB,No,27.9,37.7,Enfermedad estable,04-04-2026,Ninguna,Grado 0,,
+PX-013,24-06-2026,Mancha (patch),IB,No,33.2,44.8,,,Ninguna,Grado 0,,
+PX-013,07-08-2026,Mancha (patch),IB,No,29.6,39.9,Enfermedad estable,07-08-2026,Ninguna,Grado 0,,
+PX-013,06-11-2026,Mancha (patch),IB,No,29.3,39.6,,,Ninguna,Grado 0,,
+PX-014,15-01-2026,Mixta,IB,,18.1,24.5,,,,,,
+PX-014,05-03-2026,Mixta,IB,No,19.1,25.8,,,Dermatitis alérgica de contacto,Grado 2,Reducción de frecuencia,
+PX-014,20-04-2026,Mixta,IB,No,18.7,25.3,Enfermedad estable,20-04-2026,Ninguna,Grado 0,,
+PX-014,06-06-2026,Mixta,IB,No,18.8,25.4,,,Dermatitis irritativa,Grado 3,Suspensión temporal,
+PX-014,19-07-2026,Mixta,IB,No,16.5,22.3,Enfermedad estable,19-07-2026,Ninguna,Grado 0,,
+PX-014,19-10-2026,Mixta,IB,No,19.6,26.4,,,Dermatitis irritativa,Grado 3,Suspensión temporal,
+PX-015,23-04-2026,Mixta,IIA,,22.0,29.7,,,,,,
+PX-015,09-06-2026,Mixta,IIA,No,22.7,30.6,,,Dermatitis alérgica de contacto,Grado 1,Ninguna,
+PX-015,17-07-2026,Mixta,IIA,No,25.2,34.0,,,Dermatitis irritativa,Grado 1,Ninguna,
+PX-015,24-08-2026,Mixta,IIA,No,22.8,30.8,,,Dermatitis irritativa,Grado 1,Ninguna,
+PX-015,11-10-2026,Mixta,IIA,No,21.6,29.1,Enfermedad estable,11-10-2026,Ninguna,Grado 0,,
+PX-016,10-12-2025,Mancha (patch),IB,,40.1,54.1,,,,,,
+PX-016,25-01-2026,Mancha (patch),IB,No,44.1,59.6,,,Ninguna,Grado 0,,
+PX-016,10-03-2026,Mancha (patch),IB,No,41.1,55.5,Enfermedad estable,10-03-2026,Úlceras o ampollas,Grado 2,Reducción de frecuencia,
+PX-016,24-04-2026,Mancha (patch),IB,No,38.3,51.7,,,Dermatitis irritativa,Grado 1,Ninguna,
+PX-016,11-06-2026,Mancha (patch),IB,No,39.9,53.9,Enfermedad estable,11-06-2026,Ninguna,Grado 0,,
+PX-016,01-09-2026,Mancha (patch),IB,No,37.3,50.3,,,Ninguna,Grado 0,,
+PX-016,17-10-2026,Mancha (patch),IB,No,40.6,54.8,Enfermedad estable,17-10-2026,Ninguna,Grado 0,,
+PX-017,02-12-2025,Mancha (patch),IA,,8.5,11.5,,,,,,
+PX-017,14-01-2026,Mancha (patch),IA,No,8.6,11.6,,,Ninguna,Grado 0,,15
+PX-017,24-02-2026,Mancha (patch),IA,No,9.5,13.1,,,Ninguna,Grado 0,,15
+PX-017,12-04-2026,Mancha (patch),IA,No,9.4,12.7,,,Ninguna,Grado 0,,17
+PX-017,20-05-2026,Mancha (patch),IA,No,9.5,13.9,Enfermedad estable,20-05-2026,Ninguna,Grado 0,,14
+PX-017,28-06-2026,Mancha (patch),IA,No,9.5,13.8,,,Ninguna,Grado 0,,14
+PX-017,11-08-2026,Mancha (patch),IIB,Sí,9.5,16.2,Progresión,11-08-2026,Ninguna,Grado 0,,16
+PX-017,29-09-2026,Mancha (patch),IIB,No,9.5,18.1,,,Ninguna,Grado 0,,18
+PX-017,10-11-2026,Mancha (patch),IIB,Sí,9.5,20.1,Progresión,10-11-2026,Ninguna,Grado 0,,15
+PX-018,25-02-2026,Mancha (patch),IA,,7.7,10.4,,,,,,
+PX-018,15-04-2026,Mancha (patch),IA,No,7.6,10.2,,,Ninguna,Grado 0,,
+PX-018,28-05-2026,Mancha (patch),IA,No,8.6,11.6,Enfermedad estable,28-05-2026,Úlceras o ampollas,Grado 3,Suspensión temporal,
+PX-018,14-07-2026,Mancha (patch),IA,No,8.3,11.2,,,Dermatitis alérgica de contacto,Grado 1,Ninguna,
+PX-018,27-08-2026,Mancha (patch),IA,No,7.8,10.5,Enfermedad estable,27-08-2026,Ninguna,Grado 0,,
+PX-019,02-11-2025,Mancha (patch),IA,,7.8,10.5,,,,,,
+PX-019,17-12-2025,Mancha (patch),IA,No,6.4,8.6,,,Dermatitis irritativa,Grado 2,Reducción de frecuencia,
+PX-019,27-01-2026,Mancha (patch),IA,No,5.5,7.4,Enfermedad estable,27-01-2026,Ninguna,Grado 0,,
+PX-019,06-03-2026,Mancha (patch),IA,No,4.3,5.8,,,Úlceras o ampollas,Grado 3,Suspensión temporal,
+PX-019,14-04-2026,Mancha (patch),IA,No,3.3,4.5,Respuesta parcial,14-04-2026,Ninguna,Grado 0,,
+PX-019,23-05-2026,Mancha (patch),IA,No,2.1,2.8,,,Ninguna,Grado 0,,
+PX-019,06-07-2026,Mancha (patch),IA,No,0.8,1.1,Respuesta parcial,06-07-2026,Ninguna,Grado 0,,
+PX-019,24-08-2026,Mancha (patch),IA,No,0.0,0.0,,,Ninguna,Grado 0,,
+PX-019,11-10-2026,Mancha (patch),IA,No,0.0,0.0,Respuesta completa,11-10-2026,Ninguna,Grado 0,,
+PX-020,07-09-2025,Placa,IB,,16.5,22.3,,,,,,
+PX-020,19-10-2025,Placa,IB,No,14.3,19.3,,,Ninguna,Grado 0,,
+PX-020,02-12-2025,Placa,IB,No,12.4,16.7,Enfermedad estable,02-12-2025,Ninguna,Grado 0,,
+PX-020,17-01-2026,Placa,IB,No,8.9,12.0,,,Ninguna,Grado 0,,
+PX-020,01-03-2026,Placa,IB,No,6.0,8.1,Respuesta parcial,01-03-2026,Ninguna,Grado 0,,
+PX-020,10-04-2026,Placa,IB,No,5.9,8.0,,,Hiperpigmentación,Grado 1,Ninguna,
+PX-020,26-05-2026,Placa,IB,No,5.6,7.6,Respuesta parcial,26-05-2026,Ninguna,Grado 0,,
+PX-020,10-07-2026,Placa,IB,No,6.0,8.1,,,Ninguna,Grado 0,,
+PX-020,18-08-2026,Placa,IB,No,5.4,7.3,Respuesta parcial,18-08-2026,Ninguna,Grado 0,,
+PX-020,27-09-2026,Placa,IB,No,5.7,7.7,,,Ninguna,Grado 0,,
+PX-020,11-11-2026,Placa,IB,No,5.9,8.0,Respuesta parcial,11-11-2026,Ninguna,Grado 0,,
+PX-021,13-09-2025,Mancha (patch),IB,,18.5,25.0,,,,,,
+PX-021,28-10-2025,Mancha (patch),IB,No,17.6,23.7,,,Ninguna,Grado 0,,
+PX-021,09-12-2025,Mancha (patch),IB,No,20.1,27.2,Enfermedad estable,09-12-2025,Hiperpigmentación,Grado 1,Ninguna,
+PX-021,20-01-2026,Mancha (patch),IB,No,21.3,28.7,,,Dermatitis alérgica de contacto,Grado 1,Ninguna,
+PX-021,10-03-2026,Mancha (patch),IIB,Sí,23.3,31.4,Progresión,10-03-2026,Ninguna,Grado 0,,
+PX-021,28-04-2026,Mancha (patch),IIB,No,27.3,36.9,,,Dermatitis irritativa,Grado 2,Reducción de frecuencia,
+PX-021,16-06-2026,Mancha (patch),IIB,Sí,27.5,37.1,Progresión,16-06-2026,Ninguna,Grado 0,,
+PX-021,25-07-2026,Mancha (patch),IIB,No,29.5,39.8,,,Ninguna,Grado 0,,
+PX-021,04-09-2026,Mancha (patch),IIB,Sí,29.3,39.6,Progresión,04-09-2026,Ninguna,Grado 0,,
+PX-021,18-10-2026,Mancha (patch),IIB,No,30.1,40.7,,,Ninguna,Grado 0,,
+PX-022,08-05-2026,Mancha (patch),IB,,30.1,40.6,,,,,,
+PX-022,18-06-2026,Mancha (patch),IB,No,25.1,33.9,,,Ninguna,Grado 0,,15
+PX-022,28-07-2026,Mancha (patch),IB,No,20.7,28.0,,,Ninguna,Grado 0,,14
+PX-022,09-09-2026,Mancha (patch),IB,No,15.2,20.5,,,Ninguna,Grado 0,,15
+PX-022,24-10-2026,Mancha (patch),IB,No,12.3,16.6,Respuesta parcial,24-10-2026,Ninguna,Grado 0,,16
+PX-023,15-02-2026,Mancha (patch),IB,,11.6,15.6,,,,,,
+PX-023,31-03-2026,Mancha (patch),IB,No,11.3,15.2,,,Ninguna,Grado 0,,16
+PX-023,19-05-2026,Mancha (patch),IB,No,13.5,18.2,Enfermedad estable,19-05-2026,Dermatitis alérgica de contacto,Grado 2,Reducción de frecuencia,18
+PX-023,05-07-2026,Mancha (patch),IB,No,11.9,16.0,,,Dermatitis irritativa,Grado 2,Reducción de frecuencia,17
+PX-023,15-08-2026,Mancha (patch),IB,No,11.9,16.0,Enfermedad estable,15-08-2026,Ninguna,Grado 0,,15
+PX-023,29-09-2026,Mancha (patch),IB,No,11.4,15.4,,,Ninguna,Grado 0,,16
+PX-023,09-11-2026,Mancha (patch),IB,No,10.7,14.5,Enfermedad estable,09-11-2026,Foliculitis o infección,Grado 1,Ninguna,15
+PX-024,25-01-2026,Mixta,IB,,25.7,34.7,,,,,,
+PX-024,15-03-2026,Mixta,IB,No,21.2,28.6,,,Ninguna,Grado 0,,18
+PX-024,24-04-2026,Mixta,IB,No,17.9,24.2,Enfermedad estable,24-04-2026,Ninguna,Grado 0,,14
+PX-024,04-06-2026,Mixta,IB,No,14.1,19.0,,,Dermatitis irritativa,Grado 2,Reducción de frecuencia,15
+PX-024,13-07-2026,Mixta,IB,No,10.4,14.0,Respuesta parcial,13-07-2026,Ninguna,Grado 0,,14
+PX-024,31-08-2026,Mixta,IB,No,8.3,11.2,,,Ninguna,Grado 0,,18
+PX-024,14-10-2026,Mixta,IB,No,10.2,13.8,Respuesta parcial,14-10-2026,Ninguna,Grado 0,,16
+PX-025,26-09-2025,Mancha (patch),IA,,6.2,8.4,,,,,,
+PX-025,09-11-2025,Mancha (patch),IA,No,5.9,8.0,,,Dermatitis irritativa,Grado 3,Suspensión temporal,16
+PX-025,22-12-2025,Mancha (patch),IA,No,5.4,7.3,Enfermedad estable,22-12-2025,Foliculitis o infección,Grado 2,Reducción de frecuencia,15
+PX-025,05-02-2026,Mancha (patch),IA,No,6.8,9.2,,,Ninguna,Grado 0,,16
+PX-025,24-03-2026,Mancha (patch),IA,No,6.6,,Enfermedad estable,24-03-2026,Ninguna,Grado 0,,17
+PX-025,09-05-2026,Mancha (patch),IA,No,6.2,8.4,,,Ninguna,Grado 0,,16
+PX-025,22-06-2026,Mancha (patch),IA,No,6.7,9.0,Enfermedad estable,22-06-2026,Ninguna,Grado 0,,16
+PX-025,11-09-2026,Mancha (patch),IA,No,6.2,8.4,,,Ninguna,Grado 0,,29
+PX-025,28-10-2026,Mancha (patch),IA,No,6.3,8.5,Enfermedad estable,28-10-2026,Ninguna,Grado 0,,17
+PX-026,28-11-2025,Tumor,IIB,,45.3,61.1,,,,,,
+PX-026,10-01-2026,Tumor,IIB,No,37.5,50.6,,,Ninguna,Grado 0,,
+PX-026,22-02-2026,Tumor,IIB,No,29.7,40.1,Enfermedad estable,22-02-2026,Ninguna,Grado 0,,
+PX-026,12-04-2026,Tumor,IIB,No,25.4,34.3,,,Ninguna,Grado 0,,
+PX-026,24-05-2026,Tumor,IIB,No,15.9,21.5,Respuesta parcial,24-05-2026,Ninguna,Grado 0,,
+PX-026,01-07-2026,Tumor,IIB,No,9.6,12.9,,,Ninguna,Grado 0,,
+PX-026,16-08-2026,Tumor,IIB,No,2.7,3.6,Respuesta parcial,16-08-2026,Ninguna,Grado 0,,
+PX-026,29-09-2026,Tumor,IIB,No,0.0,0.0,,,Dermatitis irritativa,Grado 2,Reducción de frecuencia,
+PX-026,06-11-2026,Tumor,IIB,No,0.0,0.0,Respuesta completa,06-11-2026,Ninguna,Grado 0,,
+PX-027,08-06-2026,Placa,IB,,20.2,27.3,,,,,,
+PX-027,26-07-2026,Placa,IB,No,15.9,21.4,,,Ninguna,Grado 0,,17
+PX-027,08-09-2026,Placa,IB,No,13.7,18.5,Enfermedad estable,08-09-2026,Ninguna,Grado 0,,16
+PX-027,25-10-2026,Placa,IB,No,11.0,14.8,,,Dermatitis irritativa,Grado 1,Ninguna,17
+PX-028,10-10-2025,Mixta,IIA,,16.4,22.2,,,,,,
+PX-028,22-11-2025,Mixta,IIA,No,14.4,19.4,,,Ninguna,Grado 0,,
+PX-028,08-01-2026,Mixta,IIA,No,17.2,23.2,Enfermedad estable,08-01-2026,Ninguna,Grado 0,,
+PX-028,22-02-2026,Mixta,IIA,No,15.8,21.3,,,Ninguna,Grado 0,,
+PX-028,01-04-2026,Mixta,IIA,No,15.0,20.3,Enfermedad estable,01-04-2026,Ninguna,Grado 0,,
+PX-028,19-05-2026,Mixta,IIA,No,21.0,28.3,,,Ninguna,Grado 0,,
+PX-028,03-07-2026,Mixta,IIA,No,16.7,22.5,Enfermedad estable,03-07-2026,Ninguna,Grado 0,,
+PX-028,10-10-2026,Mixta,IIA,No,16.8,22.7,,,Ninguna,Grado 0,,
+PX-029,29-04-2026,Mancha (patch),IA,,3.3,4.5,,,,,,
+PX-029,12-06-2026,Mancha (patch),IA,No,2.8,3.8,,,Ninguna,Grado 0,,
+PX-029,30-07-2026,Mancha (patch),IA,No,2.3,3.1,Enfermedad estable,30-07-2026,Dermatitis irritativa,Grado 2,Reducción de frecuencia,
+PX-029,13-09-2026,Mancha (patch),IA,No,1.8,2.4,,,Dermatitis irritativa,Grado 1,Ninguna,
+PX-029,21-10-2026,Mancha (patch),IA,No,1.3,1.8,Respuesta parcial,21-10-2026,Ninguna,Grado 0,,
+PX-030,21-11-2025,Mancha (patch),IA,,8.1,11.0,,,,,,
+PX-030,02-01-2026,Mancha (patch),IA,No,7.0,9.4,,,Ninguna,Grado 0,,
+PX-030,16-02-2026,Mancha (patch),IA,No,5.9,8.0,Enfermedad estable,16-02-2026,Ninguna,Grado 0,,
+PX-030,26-03-2026,Mancha (patch),IA,No,4.1,5.6,,,Ninguna,Grado 0,,
+PX-030,06-05-2026,Mancha (patch),IA,No,3.2,4.3,Respuesta parcial,06-05-2026,Ninguna,Grado 0,,
+PX-030,20-06-2026,Mancha (patch),IA,No,3.0,4.0,,,Ninguna,Grado 0,,
+PX-030,31-07-2026,Mancha (patch),IA,No,2.8,3.8,Respuesta parcial,31-07-2026,Ninguna,Grado 0,,
+PX-030,15-09-2026,Mancha (patch),IA,No,2.7,3.7,,,Ninguna,Grado 0,,
+PX-030,03-11-2026,Mancha (patch),IA,No,2.9,3.9,Respuesta parcial,03-11-2026,Ninguna,Grado 0,,
+PX-031,07-12-2025,Mancha (patch),IB,,37.0,49.9,,,,,,
+PX-031,15-01-2026,Mancha (patch),IB,No,35.3,47.6,,,Ninguna,Grado 0,,
+PX-031,04-03-2026,Mancha (patch),IB,No,38.6,,Enfermedad estable,04-03-2026,Dermatitis irritativa,Grado 1,Ninguna,
+PX-031,22-04-2026,Mancha (patch),IB,No,35.9,48.5,,,Ninguna,Grado 0,,
+PX-031,09-06-2026,Mancha (patch),IB,No,37.8,,Enfermedad estable,09-06-2026,Hiperpigmentación,Grado 2,Reducción de frecuencia,
+PX-031,04-09-2026,Mancha (patch),IB,No,37.5,50.6,,,Ninguna,Grado 0,,
+PX-031,23-10-2026,Mancha (patch),IB,No,42.1,56.9,Enfermedad estable,23-10-2026,Ninguna,Grado 0,,
+PX-032,30-01-2026,Tumor,IVA1,,81.6,110.1,,,,,,
+PX-032,19-03-2026,Tumor,IVA1,No,65.8,88.8,,,Ninguna,Grado 0,,
+PX-032,30-04-2026,Tumor,IVA1,No,53.5,72.2,Enfermedad estable,30-04-2026,Ninguna,Grado 0,,
+PX-032,16-06-2026,Tumor,IVA1,No,40.5,54.7,,,Dermatitis alérgica de contacto,Grado 2,Reducción de frecuencia,
+PX-032,29-07-2026,Tumor,IVA1,No,27.7,37.4,Respuesta parcial,29-07-2026,Ninguna,Grado 0,,
+PX-032,13-09-2026,Tumor,IVA1,No,30.8,41.6,,,Dermatitis irritativa,Grado 2,Reducción de frecuencia,
+PX-032,27-10-2026,Tumor,IVA1,No,30.4,41.1,Respuesta parcial,27-10-2026,Ninguna,Grado 0,,
+PX-033,13-05-2026,Placa,IA,,8.1,11.0,,,,,,
+PX-033,23-06-2026,Placa,IA,No,8.1,10.9,,,Ninguna,Grado 0,,15
+PX-033,04-08-2026,Placa,IA,No,7.1,9.6,,,Ninguna,Grado 0,,15
+PX-033,11-09-2026,Placa,IA,No,7.9,10.6,,,Ninguna,Grado 0,,14
+PX-033,26-10-2026,Placa,IA,No,7.8,10.5,Enfermedad estable,26-10-2026,Dermatitis irritativa,Grado 1,Ninguna,16
+PX-034,20-10-2025,Mancha (patch),IA,,4.9,6.6,,,,,,
+PX-034,01-12-2025,Mancha (patch),IA,No,4.9,6.6,,,Ninguna,Grado 0,,
+PX-034,16-01-2026,Mancha (patch),IA,No,5.8,7.8,Enfermedad estable,16-01-2026,Ninguna,Grado 0,,
+PX-034,06-03-2026,Mancha (patch),IA,No,4.9,6.6,,,Ninguna,Grado 0,,
+PX-034,17-04-2026,Mancha (patch),IA,No,4.6,6.2,Enfermedad estable,17-04-2026,Ninguna,Grado 0,,
+PX-034,26-05-2026,Mancha (patch),IA,No,5.1,6.9,,,Ninguna,Grado 0,,
+PX-034,12-07-2026,Mancha (patch),IA,No,4.7,6.3,Enfermedad estable,12-07-2026,Úlceras o ampollas,Grado 1,Ninguna,
+PX-035,22-05-2026,Mixta,IB,,23.7,32.0,,,,,,
+PX-035,06-07-2026,Mixta,IB,No,18.4,24.9,,,Foliculitis o infección,Grado 1,Ninguna,
+PX-035,19-08-2026,Mixta,IB,No,16.7,22.5,Enfermedad estable,19-08-2026,Foliculitis o infección,Grado 1,Ninguna,
+PX-035,06-10-2026,Mixta,IB,No,12.5,16.9,,,Ninguna,Grado 0,,
+PX-036,10-04-2026,Mixta,IIA,,17.0,23.0,,,,,,
+PX-036,29-05-2026,Mixta,IIA,No,19.6,26.5,,,Ninguna,Grado 0,,
+PX-036,10-07-2026,Mixta,IIA,No,15.5,20.9,Enfermedad estable,10-07-2026,Ninguna,Grado 0,,
+PX-036,28-08-2026,Mixta,IIA,No,17.9,24.1,,,Ninguna,Grado 0,,
+PX-037,27-04-2026,Mixta,IIA,,11.0,14.8,,,,,,
+PX-037,09-06-2026,Mixta,IIA,No,9.6,12.9,,,Ninguna,Grado 0,,
+PX-037,18-07-2026,Mixta,IIA,No,7.7,10.4,,,Ninguna,Grado 0,,
+PX-037,04-09-2026,Mixta,IIA,No,5.9,8.0,,,Ninguna,Grado 0,,
+PX-038,05-11-2025,Mixta,IB,,30.2,40.8,,,,,,
+PX-038,20-12-2025,Mixta,IB,No,29.1,39.3,,,Foliculitis o infección,Grado 1,Ninguna,
+PX-038,03-02-2026,Mixta,IB,No,28.3,38.2,Enfermedad estable,03-02-2026,Ninguna,Grado 0,,
+PX-038,17-03-2026,Mixta,IB,No,31.7,42.8,,,Úlceras o ampollas,Grado 2,Reducción de frecuencia,
+PX-038,27-04-2026,Mixta,IB,No,30.1,40.7,Enfermedad estable,27-04-2026,Ninguna,Grado 0,,
+PX-038,11-06-2026,Mixta,IB,No,32.9,44.4,,,Ninguna,Grado 0,,
+PX-038,26-07-2026,Mixta,IB,No,29.6,40.0,Enfermedad estable,26-07-2026,Ninguna,Grado 0,,
+PX-038,20-10-2026,Mixta,IB,No,28.0,37.8,,,Úlceras o ampollas,Grado 1,Ninguna,
+PX-039,02-11-2025,Mancha (patch),IA,,5.8,7.8,,,,,,
+PX-039,16-12-2025,Mancha (patch),IA,No,5.4,7.3,,,Ninguna,Grado 0,,16
+PX-039,01-02-2026,Mancha (patch),IA,No,5.6,7.6,Enfermedad estable,01-02-2026,Ninguna,Grado 0,,17
+PX-039,19-03-2026,Mancha (patch),IA,No,6.0,8.1,,,Ninguna,Grado 0,,16
+PX-039,26-04-2026,Mancha (patch),IA,No,5.6,7.5,Enfermedad estable,26-04-2026,Dermatitis alérgica de contacto,Grado 2,Reducción de frecuencia,14
+PX-039,04-06-2026,Mancha (patch),IA,No,5.5,7.4,,,Ninguna,Grado 0,,14
+PX-039,15-07-2026,Mancha (patch),IA,No,6.3,8.5,Enfermedad estable,15-07-2026,Ninguna,Grado 0,,15
+PX-039,08-10-2026,Mancha (patch),IA,No,5.6,7.5,,,Ninguna,Grado 0,,30
+PX-040,27-10-2025,Mancha (patch),IA,,8.1,11.0,,,,,,
+PX-040,10-12-2025,Mancha (patch),IA,No,8.8,11.9,,,Ninguna,Grado 0,,
+PX-040,28-01-2026,Mancha (patch),IA,No,7.3,9.9,Enfermedad estable,28-01-2026,Ninguna,Grado 0,,
+PX-040,11-03-2026,Mancha (patch),IA,No,8.4,11.4,,,Foliculitis o infección,Grado 2,Reducción de frecuencia,
+PX-040,18-04-2026,Mancha (patch),IA,No,9.0,12.1,Enfermedad estable,18-04-2026,Ninguna,Grado 0,,
+PX-040,31-05-2026,Mancha (patch),IA,No,8.0,10.8,,,Ninguna,Grado 0,,
+PX-040,13-07-2026,Mancha (patch),IA,No,8.0,10.8,Enfermedad estable,13-07-2026,Ninguna,Grado 0,,
+PX-040,12-10-2026,Mancha (patch),IA,No,8.4,11.4,,,Ninguna,Grado 0,,
+PX-041,21-12-2025,Mixta,IIA,,9.6,12.9,,,,,,
+PX-041,29-01-2026,Mixta,IIA,No,9.9,13.3,,,Dermatitis irritativa,Grado 3,Suspensión temporal,
+PX-041,13-03-2026,Mixta,IIA,No,10.4,14.0,,,Ninguna,Grado 0,,
+PX-041,29-04-2026,Mixta,IIA,No,9.6,13.0,,,Ninguna,Grado 0,,
+PX-041,13-06-2026,Mixta,IIA,No,9.1,12.3,Enfermedad estable,13-06-2026,Ninguna,Grado 0,,
+PX-041,30-07-2026,Mixta,IIA,No,10.9,14.7,,,Ninguna,Grado 0,,
+PX-041,17-09-2026,Mixta,IIA,No,9.3,12.6,Enfermedad estable,17-09-2026,Ninguna,Grado 0,,
+PX-042,15-06-2026,Eritrodermia,IIIA,,85.8,115.8,,,,,,
+PX-042,27-07-2026,Eritrodermia,IIIA,No,70.6,95.3,,,Ninguna,Grado 0,,
+PX-042,10-09-2026,Eritrodermia,IIIA,No,61.8,83.4,Enfermedad estable,10-09-2026,Hiperpigmentación,Grado 1,Ninguna,
+PX-042,21-10-2026,Eritrodermia,IIIA,No,47.3,63.8,,,Ninguna,Grado 0,,
+PX-043,27-10-2025,Placa,IIA,,25.6,34.6,,,,,,
+PX-043,04-12-2025,Placa,IIA,No,21.4,28.9,,,Ninguna,Grado 0,,14
+PX-043,19-01-2026,Placa,IIA,No,17.9,24.2,,,Ninguna,Grado 0,,16
+PX-043,09-03-2026,Placa,IIA,No,12.3,16.6,,,Ninguna,Grado 0,,18
+PX-043,27-04-2026,Placa,IIA,No,8.7,11.8,Respuesta parcial,27-04-2026,Ninguna,Grado 0,,18
+PX-043,12-06-2026,Placa,IIA,No,8.2,11.1,,,Ninguna,Grado 0,,16
+PX-043,21-07-2026,Placa,IIA,No,8.7,11.7,Respuesta parcial,21-07-2026,Ninguna,Grado 0,,14
+PX-043,30-08-2026,Placa,IIA,No,9.3,12.5,,,Ninguna,Grado 0,,14
+PX-043,12-10-2026,Placa,IIA,No,8.9,12.0,Respuesta parcial,12-10-2026,Ninguna,Grado 0,,15
+PX-044,09-05-2026,Mancha (patch),IA,,7.0,9.4,,,,,,
+PX-044,21-06-2026,Mancha (patch),IA,No,7.3,9.9,,,Ninguna,Grado 0,,15
+PX-044,07-08-2026,Mancha (patch),IA,No,7.0,9.4,Enfermedad estable,07-08-2026,Ninguna,Grado 0,,17
+PX-044,16-09-2026,Mancha (patch),IA,No,6.2,8.4,,,Ninguna,Grado 0,,14
+PX-044,02-11-2026,Mancha (patch),IA,No,7.4,10.0,Enfermedad estable,02-11-2026,Ninguna,Grado 0,,17
+PX-045,13-03-2026,Mancha (patch),IA,,2.4,3.3,,,,,,
+PX-045,27-04-2026,Mancha (patch),IA,No,1.9,2.5,,,Ninguna,Grado 0,,
+PX-045,15-06-2026,Mancha (patch),IA,No,1.6,2.2,Enfermedad estable,15-06-2026,Dermatitis irritativa,Grado 1,Ninguna,
+PX-045,03-08-2026,Mancha (patch),IA,No,1.2,1.6,,,Hiperpigmentación,Grado 2,Reducción de frecuencia,
+PX-045,12-09-2026,Mancha (patch),IA,No,0.9,1.2,Respuesta parcial,12-09-2026,Ninguna,Grado 0,,
+PX-045,30-10-2026,Mancha (patch),IA,No,0.8,1.1,,,Ninguna,Grado 0,,
+PX-046,02-02-2026,Eritrodermia,IIIA,,69.9,94.4,,,,,,
+PX-046,16-03-2026,Eritrodermia,IIIA,No,81.5,110.0,,,Ninguna,Grado 0,,15
+PX-046,23-04-2026,Eritrodermia,IIIA,No,66.5,89.8,,,Ninguna,Grado 0,,14
+PX-046,03-06-2026,Eritrodermia,IIIA,No,69.8,94.2,,,Ninguna,Grado 0,,15
+PX-046,20-07-2026,Eritrodermia,IIIA,No,67.3,90.9,Enfermedad estable,20-07-2026,Ninguna,Grado 0,,17
+PX-046,30-08-2026,Eritrodermia,IIIA,No,69.4,93.7,,,Dermatitis irritativa,Grado 3,Suspensión temporal,15
+PX-046,18-10-2026,Eritrodermia,IIIA,No,58.6,79.1,Enfermedad estable,18-10-2026,Ninguna,Grado 0,,18
+PX-047,12-01-2026,Mixta,IIA,,21.3,28.7,,,,,,
+PX-047,02-03-2026,Mixta,IIA,No,18.2,24.6,,,Ninguna,Grado 0,,18
+PX-047,18-04-2026,Mixta,IIA,No,14.1,19.1,Enfermedad estable,18-04-2026,Ninguna,Grado 0,,17
+PX-047,29-05-2026,Mixta,IIA,No,10.2,13.8,,,Ninguna,Grado 0,,15
+PX-047,17-07-2026,Mixta,IIA,No,7.2,9.7,Respuesta parcial,17-07-2026,Ninguna,Grado 0,,18
+PX-047,27-08-2026,Mixta,IIA,No,,5.6,,,Ninguna,Grado 0,,15
+PX-048,03-01-2026,Placa,IB,,13.7,18.5,,,,,,
+PX-048,10-02-2026,Placa,IB,No,14.3,19.3,,,Ninguna,Grado 0,,14
+PX-048,20-03-2026,Placa,IB,No,13.2,17.8,,,Ninguna,Grado 0,,14
+PX-048,07-05-2026,Placa,IB,No,10.3,13.9,,,Dermatitis alérgica de contacto,Grado 2,Reducción de frecuencia,17
+PX-048,25-06-2026,Placa,IB,Sí,14.8,20.0,Progresión,25-06-2026,Ninguna,Grado 0,,18
+PX-048,02-08-2026,Placa,IB,No,14.4,19.4,,,Ninguna,Grado 0,,14
+PX-048,18-09-2026,Placa,IB,No,11.5,15.5,Enfermedad estable,18-09-2026,Ninguna,Grado 0,,17
+PX-049,25-05-2026,Mixta,IA,,8.1,11.0,,,,,,
+PX-049,08-07-2026,Mixta,IA,No,8.7,11.8,,,Ninguna,Grado 0,,16
+PX-049,21-08-2026,Mixta,IA,No,8.0,10.8,Enfermedad estable,21-08-2026,Ninguna,Grado 0,,16
+PX-049,08-10-2026,Mixta,IA,No,7.0,9.5,,,Ninguna,Grado 0,,17
+PX-049,15-11-2026,Mixta,IA,No,7.7,10.4,Enfermedad estable,15-11-2026,Ninguna,Grado 0,,14
+PX-050,11-03-2026,Eritrodermia,IVA1,,100,138.1,,,,,,
+PX-050,19-04-2026,Eritrodermia,IVA1,No,100,137.6,,,Ninguna,Grado 0,,14
+PX-050,01-06-2026,Eritrodermia,IVA1,No,100,136.8,,,Ninguna,Grado 0,,15
+PX-050,18-07-2026,Eritrodermia,IVA1,No,99.9,134.8,,,Ninguna,Grado 0,,17
+PX-050,26-08-2026,Eritrodermia,IVA1,No,100,142.1,Enfermedad estable,26-08-2026,Ninguna,Grado 0,,14
+PX-050,09-10-2026,Eritrodermia,IVA1,No,100,144.4,,,Ninguna,Grado 0,,16
+PX-051,30-09-2025,Mixta,IIA,,19.0,25.7,,,,,,
+PX-051,09-11-2025,Mixta,IIA,No,19.2,25.9,,,Ninguna,Grado 0,,
+PX-051,20-12-2025,Mixta,IIA,No,18.1,24.4,,,Ninguna,Grado 0,,
+PX-051,04-02-2026,Mixta,IIA,No,19.9,26.8,,,Ninguna,Grado 0,,
+PX-051,20-03-2026,Mixta,IIA,No,19.9,26.8,Enfermedad estable,20-03-2026,Ninguna,Grado 0,,
+PX-051,28-04-2026,Mixta,IIA,No,19.5,26.3,,,Ninguna,Grado 0,,
+PX-051,09-06-2026,Mixta,IIA,No,20.5,27.7,Enfermedad estable,09-06-2026,Ninguna,Grado 0,,
+PX-051,08-09-2026,Mixta,IIA,No,18.1,24.5,,,Dermatitis alérgica de contacto,Grado 1,Ninguna,
+PX-051,23-10-2026,Mixta,IIA,No,19.9,26.9,Enfermedad estable,23-10-2026,Ninguna,Grado 0,,
+PX-052,22-12-2025,Mixta,IB,,27.0,36.4,,,,,,
+PX-052,08-02-2026,Mixta,IB,No,20.2,27.3,,,Ninguna,Grado 0,,17
+PX-052,19-03-2026,Mixta,IB,No,18.3,24.7,Enfermedad estable,19-03-2026,Ninguna,Grado 0,,14
+PX-052,30-04-2026,Mixta,IB,No,14.7,19.8,,,Ninguna,Grado 0,,15
+PX-052,17-06-2026,Mixta,IB,No,9.7,13.1,Respuesta parcial,17-06-2026,Ninguna,Grado 0,,17
+PX-052,02-08-2026,Mixta,IB,No,5.1,6.9,,,Ninguna,Grado 0,,16
+PX-053,28-03-2026,Mancha (patch),IA,,2.7,3.6,,,,,,
+PX-053,05-05-2026,Mancha (patch),IA,No,2.4,3.3,,,Ninguna,Grado 0,,
+PX-053,20-06-2026,Mancha (patch),IA,No,2.4,3.3,,,Hiperpigmentación,Grado 1,Ninguna,
+PX-053,05-08-2026,Mancha (patch),IA,No,2.3,3.1,,,Ninguna,Grado 0,,
+PX-053,16-09-2026,Mancha (patch),IA,No,2.7,3.6,Enfermedad estable,16-09-2026,Ninguna,Grado 0,,
+PX-053,25-10-2026,Mancha (patch),IA,No,2.7,3.7,,,Dermatitis alérgica de contacto,Grado 1,Ninguna,
+PX-054,16-04-2026,Eritrodermia,IVA1,,83.6,112.8,,,,,,
+PX-054,30-05-2026,Eritrodermia,IVA1,No,65.7,88.7,,,Ninguna,Grado 0,,16
+PX-054,14-07-2026,Eritrodermia,IVA1,No,61.7,83.3,Enfermedad estable,14-07-2026,Ninguna,Grado 0,,16
+PX-054,23-08-2026,Eritrodermia,IVA1,No,39.9,53.9,,,Ninguna,Grado 0,,14
+PX-054,02-10-2026,Eritrodermia,IVA1,No,32.3,43.6,Respuesta parcial,02-10-2026,Ninguna,Grado 0,,14
+PX-054,12-11-2026,Eritrodermia,IVA1,No,26.9,36.3,,,Dermatitis irritativa,Grado 2,Reducción de frecuencia,15
+PX-055,25-04-2026,Mancha (patch),IA,,8.7,11.7,,,,,,
+PX-055,06-06-2026,Mancha (patch),IA,No,7.9,10.6,,,Ninguna,Grado 0,,
+PX-055,22-07-2026,Mancha (patch),IA,No,8.6,11.6,Enfermedad estable,22-07-2026,Ninguna,Grado 0,,
+PX-055,05-09-2026,Mancha (patch),IA,No,8.6,11.6,,,Ninguna,Grado 0,,
+PX-055,15-10-2026,Mancha (patch),IA,No,9.0,12.2,Enfermedad estable,15-10-2026,Dermatitis irritativa,Grado 1,Ninguna,
+PX-056,12-10-2025,Placa,IB,,43.0,58.0,,,,,,
+PX-056,27-11-2025,Placa,IB,No,41.7,56.3,,,Ninguna,Grado 0,,
+PX-056,12-01-2026,Placa,IB,No,44.4,60.0,Enfermedad estable,12-01-2026,Ninguna,Grado 0,,
+PX-056,20-02-2026,Placa,IB,No,35.2,47.5,,,Ninguna,Grado 0,,
+PX-056,06-04-2026,Placa,IIB,Sí,47.2,63.7,Progresión,06-04-2026,Ninguna,Grado 0,,
+PX-056,17-05-2026,Placa,IIB,No,44.9,,,,Ninguna,Grado 0,,
+PX-056,03-07-2026,Placa,IIB,No,42.7,57.7,Enfermedad estable,03-07-2026,Ninguna,Grado 0,,
+PX-056,03-10-2026,Placa,IIB,No,46.3,62.5,,,Ninguna,Grado 0,,
+PX-057,22-02-2026,Placa,IA,,5.3,7.2,,,,,,
+PX-057,04-04-2026,Placa,IA,No,4.7,6.4,,,Ninguna,Grado 0,,15
+PX-057,19-05-2026,Placa,IA,No,3.8,5.1,Enfermedad estable,19-05-2026,Ninguna,Grado 0,,16
+PX-057,07-07-2026,Placa,IA,No,2.7,3.6,,,Foliculitis o infección,Grado 1,Ninguna,18
+PX-057,17-08-2026,Placa,IA,No,1.9,2.5,Respuesta parcial,17-08-2026,Ninguna,Grado 0,,15
+PX-057,03-10-2026,Placa,IA,No,1.9,2.6,,,Ninguna,Grado 0,,17
+PX-058,16-09-2025,Tumor,IIB,,56.7,76.5,,,,,,
+PX-058,29-10-2025,Tumor,IIB,No,48.1,65.0,,,Ninguna,Grado 0,,15
+PX-058,06-12-2025,Tumor,IIB,No,37.9,51.2,,,Ninguna,Grado 0,,14
+PX-058,17-01-2026,Tumor,IIB,No,33.6,45.3,,,Ninguna,Grado 0,,15
+PX-058,26-02-2026,Tumor,IIB,No,24.7,33.3,Respuesta parcial,26-02-2026,Ninguna,Grado 0,,14
+PX-058,06-04-2026,Tumor,IIB,No,19.9,26.8,,,Ninguna,Grado 0,,14
+PX-058,20-05-2026,Tumor,IIB,No,20.4,27.5,Respuesta parcial,20-05-2026,Ninguna,Grado 0,,16
+PX-058,27-06-2026,Tumor,IIB,No,21.2,28.6,,,Ninguna,Grado 0,,14
+PX-058,08-08-2026,Tumor,IIB,No,19.7,26.6,Respuesta parcial,08-08-2026,Hiperpigmentación,Grado 1,Ninguna,15
+PX-058,16-09-2026,Tumor,IIB,No,19.5,26.3,,,Ninguna,Grado 0,,14
+PX-058,29-10-2026,Tumor,IIB,No,20.5,27.7,Respuesta parcial,29-10-2026,Dermatitis irritativa,Grado 1,Ninguna,15
+PX-059,16-02-2026,Mancha (patch),IA,,3.2,4.3,,,,,,
+PX-059,27-03-2026,Mancha (patch),IA,No,3.3,4.5,,,Ninguna,Grado 0,,14
+PX-059,07-05-2026,Mancha (patch),IA,No,3.6,4.8,,,Ninguna,Grado 0,,15
+PX-059,24-06-2026,Mancha (patch),IA,No,3.5,4.7,,,Ninguna,Grado 0,,17
+PX-059,12-08-2026,Mancha (patch),IA,No,3.9,,Enfermedad estable,12-08-2026,Ninguna,Grado 0,,18
+PX-060,17-03-2026,Placa,IB,,18.7,25.3,,,,,,
+PX-060,01-05-2026,Placa,IB,No,16.3,22.0,,,Ninguna,Grado 0,,16
+PX-060,13-06-2026,Placa,IB,No,13.9,18.8,Enfermedad estable,13-06-2026,Ninguna,Grado 0,,15
+PX-060,25-07-2026,Placa,IB,No,10.1,13.6,,,Dermatitis irritativa,Grado 1,Ninguna,15
+PX-060,01-09-2026,Placa,IB,No,6.8,9.2,Respuesta parcial,01-09-2026,Ninguna,Grado 0,,14
+PX-061,20-01-2026,Eritrodermia,IIIA,,79.4,107.2,,,,,,
+PX-061,03-03-2026,Eritrodermia,IIIA,No,92.5,124.9,,,Ninguna,Grado 0,,15
+PX-061,10-04-2026,Eritrodermia,IIIA,No,75.5,102.0,,,Ninguna,Grado 0,,14
+PX-061,21-05-2026,Eritrodermia,IIIA,No,79.3,107.0,,,Ninguna,Grado 0,,15
+PX-061,07-07-2026,Eritrodermia,IIIA,No,76.4,103.2,Enfermedad estable,07-07-2026,Ninguna,Grado 0,,17
+PX-061,17-08-2026,Eritrodermia,IIIA,No,78.8,106.4,,,Dermatitis irritativa,Grado 3,Suspensión temporal,15
+PX-061,05-10-2026,Eritrodermia,IIIA,No,66.5,89.8,Enfermedad estable,05-10-2026,Ninguna,Grado 0,,18
+PX-062,28-11-2025,Mixta,IIA,,22.0,29.7,,,,,,
+PX-062,16-01-2026,Mixta,IIA,No,18.8,25.4,,,Ninguna,Grado 0,,18
+PX-062,04-03-2026,Mixta,IIA,No,14.6,19.8,Enfermedad estable,04-03-2026,Ninguna,Grado 0,,17
+PX-062,14-04-2026,Mixta,IIA,No,10.5,14.3,,,Ninguna,Grado 0,,15
+PX-062,02-06-2026,Mixta,IIA,No,7.4,10.0,Respuesta parcial,02-06-2026,Ninguna,Grado 0,,18
+PX-062,13-07-2026,Mixta,IIA,No,,5.8,,,Ninguna,Grado 0,,15
+PX-063,09-12-2025,Placa,IB,,12.5,16.9,,,,,,
+PX-063,16-01-2026,Placa,IB,No,13.1,17.6,,,Ninguna,Grado 0,,14
+PX-063,23-02-2026,Placa,IB,No,12.1,16.3,,,Ninguna,Grado 0,,14
+PX-063,12-04-2026,Placa,IB,No,9.4,12.7,,,Dermatitis alérgica de contacto,Grado 2,Reducción de frecuencia,17
+PX-063,31-05-2026,Placa,IB,Sí,13.5,18.3,Progresión,31-05-2026,Ninguna,Grado 0,,18
+PX-063,08-07-2026,Placa,IB,No,13.1,17.7,,,Ninguna,Grado 0,,14
+PX-063,24-08-2026,Placa,IB,No,10.5,14.2,Enfermedad estable,24-08-2026,Ninguna,Grado 0,,17
+PX-064,14-04-2026,Mixta,IA,,8.6,11.7,,,,,,
+PX-064,28-05-2026,Mixta,IA,No,9.3,12.6,,,Ninguna,Grado 0,,16
+PX-064,11-07-2026,Mixta,IA,No,8.5,11.5,Enfermedad estable,11-07-2026,Ninguna,Grado 0,,16
+PX-064,28-08-2026,Mixta,IA,No,7.5,10.1,,,Ninguna,Grado 0,,17
+PX-064,05-10-2026,Mixta,IA,No,8.2,11.1,Enfermedad estable,05-10-2026,Ninguna,Grado 0,,14
+PX-065,11-03-2026,Eritrodermia,IVA1,,100,147.1,,,,,,
+PX-065,19-04-2026,Eritrodermia,IVA1,No,100,146.5,,,Ninguna,Grado 0,,14
+PX-065,01-06-2026,Eritrodermia,IVA1,No,100,145.7,,,Ninguna,Grado 0,,15
+PX-065,18-07-2026,Eritrodermia,IVA1,No,100.0,143.6,,,Ninguna,Grado 0,,17
+PX-065,26-08-2026,Eritrodermia,IVA1,No,100,151.3,Enfermedad estable,26-08-2026,Ninguna,Grado 0,,14
+PX-065,09-10-2026,Eritrodermia,IVA1,No,100,153.8,,,Ninguna,Grado 0,,16
+PX-066,10-09-2025,Mixta,IIA,,21.2,28.7,,,,,,
+PX-066,20-10-2025,Mixta,IIA,No,21.5,28.9,,,Ninguna,Grado 0,,
+PX-066,30-11-2025,Mixta,IIA,No,20.2,27.3,,,Ninguna,Grado 0,,
+PX-066,15-01-2026,Mixta,IIA,No,22.2,29.9,,,Ninguna,Grado 0,,
+PX-066,28-02-2026,Mixta,IIA,No,22.2,29.9,Enfermedad estable,28-02-2026,Ninguna,Grado 0,,
+PX-066,08-04-2026,Mixta,IIA,No,21.8,29.4,,,Ninguna,Grado 0,,
+PX-066,20-05-2026,Mixta,IIA,No,22.9,30.9,Enfermedad estable,20-05-2026,Ninguna,Grado 0,,
+PX-066,19-08-2026,Mixta,IIA,No,20.2,27.4,,,Dermatitis alérgica de contacto,Grado 1,Ninguna,
+PX-066,03-10-2026,Mixta,IIA,No,22.2,30.1,Enfermedad estable,03-10-2026,Ninguna,Grado 0,,
+PX-067,10-12-2025,Mixta,IB,,29.8,40.2,,,,,,
+PX-067,27-01-2026,Mixta,IB,No,22.3,30.1,,,Ninguna,Grado 0,,17
+PX-067,07-03-2026,Mixta,IB,No,20.2,27.3,Enfermedad estable,07-03-2026,Ninguna,Grado 0,,14
+PX-067,18-04-2026,Mixta,IB,No,16.2,21.8,,,Ninguna,Grado 0,,15
+PX-067,05-06-2026,Mixta,IB,No,10.7,14.5,Respuesta parcial,05-06-2026,Ninguna,Grado 0,,17
+PX-067,21-07-2026,Mixta,IB,No,5.6,7.6,,,Ninguna,Grado 0,,16
+PX-068,28-03-2026,Mancha (patch),IA,,2.7,3.6,,,,,,
+PX-068,05-05-2026,Mancha (patch),IA,No,2.4,3.3,,,Ninguna,Grado 0,,
+PX-068,20-06-2026,Mancha (patch),IA,No,2.4,3.3,,,Hiperpigmentación,Grado 1,Ninguna,
+PX-068,05-08-2026,Mancha (patch),IA,No,2.3,3.1,,,Ninguna,Grado 0,,
+PX-068,16-09-2026,Mancha (patch),IA,No,2.7,3.6,Enfermedad estable,16-09-2026,Ninguna,Grado 0,,
+PX-068,25-10-2026,Mancha (patch),IA,No,2.7,3.7,,,Dermatitis alérgica de contacto,Grado 1,Ninguna,
+PX-069,16-03-2026,Eritrodermia,IVA1,,92.4,124.6,,,,,,
+PX-069,29-04-2026,Eritrodermia,IVA1,No,72.6,98.0,,,Ninguna,Grado 0,,16
+PX-069,13-06-2026,Eritrodermia,IVA1,No,68.2,92.0,Enfermedad estable,13-06-2026,Ninguna,Grado 0,,16
+PX-069,23-07-2026,Eritrodermia,IVA1,No,44.1,59.6,,,Ninguna,Grado 0,,14
+PX-069,01-09-2026,Eritrodermia,IVA1,No,35.7,48.2,Respuesta parcial,01-09-2026,Ninguna,Grado 0,,14
+PX-069,12-10-2026,Eritrodermia,IVA1,No,29.7,40.1,,,Dermatitis irritativa,Grado 2,Reducción de frecuencia,15
+PX-070,14-04-2026,Mancha (patch),IA,,8.1,10.8,,,,,,
+PX-070,26-05-2026,Mancha (patch),IA,No,7.3,9.8,,,Ninguna,Grado 0,,
+PX-070,11-07-2026,Mancha (patch),IA,No,8.0,10.7,Enfermedad estable,11-07-2026,Ninguna,Grado 0,,
+PX-070,25-08-2026,Mancha (patch),IA,No,8.0,10.7,,,Ninguna,Grado 0,,
+PX-070,04-10-2026,Mancha (patch),IA,No,8.3,11.3,Enfermedad estable,04-10-2026,Dermatitis irritativa,Grado 1,Ninguna,
+PX-071,04-10-2025,Placa,IB,,47.3,63.8,,,,,,
+PX-071,19-11-2025,Placa,IB,No,45.9,61.9,,,Ninguna,Grado 0,,
+PX-071,04-01-2026,Placa,IB,No,48.8,66.0,Enfermedad estable,04-01-2026,Ninguna,Grado 0,,
+PX-071,12-02-2026,Placa,IB,No,38.7,52.2,,,Ninguna,Grado 0,,
+PX-071,29-03-2026,Placa,IIB,Sí,51.9,70.0,Progresión,29-03-2026,Ninguna,Grado 0,,
+PX-071,09-05-2026,Placa,IIB,No,49.4,,,,Ninguna,Grado 0,,
+PX-071,25-06-2026,Placa,IIB,No,47.0,63.4,Enfermedad estable,25-06-2026,Ninguna,Grado 0,,
+PX-071,25-09-2026,Placa,IIB,No,50.9,68.7,,,Ninguna,Grado 0,,
+PX-072,31-01-2026,Placa,IA,,6.0,8.1,,,,,,
+PX-072,13-03-2026,Placa,IA,No,5.3,7.2,,,Ninguna,Grado 0,,15
+PX-072,27-04-2026,Placa,IA,No,4.3,5.7,Enfermedad estable,27-04-2026,Ninguna,Grado 0,,16
+PX-072,15-06-2026,Placa,IA,No,3.0,4.1,,,Foliculitis o infección,Grado 1,Ninguna,18
+PX-072,26-07-2026,Placa,IA,No,2.1,2.8,Respuesta parcial,26-07-2026,Ninguna,Grado 0,,15
+PX-072,11-09-2026,Placa,IA,No,2.1,2.9,,,Ninguna,Grado 0,,17
+PX-073,02-09-2025,Tumor,IIB,,61.9,83.6,,,,,,
+PX-073,15-10-2025,Tumor,IIB,No,52.5,71.0,,,Ninguna,Grado 0,,15
+PX-073,22-11-2025,Tumor,IIB,No,41.4,55.9,,,Ninguna,Grado 0,,14
+PX-073,03-01-2026,Tumor,IIB,No,36.7,49.5,,,Ninguna,Grado 0,,15
+PX-073,12-02-2026,Tumor,IIB,No,27.0,36.4,Respuesta parcial,12-02-2026,Ninguna,Grado 0,,14
+PX-073,23-03-2026,Tumor,IIB,No,21.7,29.3,,,Ninguna,Grado 0,,14
+PX-073,06-05-2026,Tumor,IIB,No,22.3,30.0,Respuesta parcial,06-05-2026,Ninguna,Grado 0,,16
+PX-073,13-06-2026,Tumor,IIB,No,23.2,31.2,,,Ninguna,Grado 0,,14
+PX-073,25-07-2026,Tumor,IIB,No,21.5,29.1,Respuesta parcial,25-07-2026,Hiperpigmentación,Grado 1,Ninguna,15
+PX-073,02-09-2026,Tumor,IIB,No,21.3,28.7,,,Ninguna,Grado 0,,14
+PX-073,15-10-2026,Tumor,IIB,No,22.4,30.3,Respuesta parcial,15-10-2026,Dermatitis irritativa,Grado 1,Ninguna,15
+PX-074,16-02-2026,Mancha (patch),IA,,3.5,4.7,,,,,,
+PX-074,27-03-2026,Mancha (patch),IA,No,3.6,4.9,,,Ninguna,Grado 0,,14
+PX-074,07-05-2026,Mancha (patch),IA,No,3.9,5.2,,,Ninguna,Grado 0,,15
+PX-074,24-06-2026,Mancha (patch),IA,No,3.8,5.1,,,Ninguna,Grado 0,,17
+PX-074,12-08-2026,Mancha (patch),IA,No,4.2,,Enfermedad estable,12-08-2026,Ninguna,Grado 0,,18
+PX-075,03-03-2026,Placa,IB,,18.0,24.3,,,,,,
+PX-075,17-04-2026,Placa,IB,No,15.7,21.1,,,Ninguna,Grado 0,,16
+PX-075,30-05-2026,Placa,IB,No,13.4,18.1,Enfermedad estable,30-05-2026,Ninguna,Grado 0,,15
+PX-075,11-07-2026,Placa,IB,No,9.7,13.1,,,Dermatitis irritativa,Grado 1,Ninguna,15
+PX-075,18-08-2026,Placa,IB,No,6.5,8.8,Respuesta parcial,18-08-2026,Ninguna,Grado 0,,14
+PX-076,16-01-2026,Eritrodermia,IIIA,,71.6,96.7,,,,,,
+PX-076,27-02-2026,Eritrodermia,IIIA,No,83.5,112.7,,,Ninguna,Grado 0,,15
+PX-076,06-04-2026,Eritrodermia,IIIA,No,68.1,92.0,,,Ninguna,Grado 0,,14
+PX-076,17-05-2026,Eritrodermia,IIIA,No,71.5,96.5,,,Ninguna,Grado 0,,15
+PX-076,03-07-2026,Eritrodermia,IIIA,No,68.9,93.1,Enfermedad estable,03-07-2026,Ninguna,Grado 0,,17
+PX-076,13-08-2026,Eritrodermia,IIIA,No,71.1,96.0,,,Dermatitis irritativa,Grado 3,Suspensión temporal,15
+PX-076,01-10-2026,Eritrodermia,IIIA,No,60.0,81.0,Enfermedad estable,01-10-2026,Ninguna,Grado 0,,18
+PX-077,05-02-2026,Mixta,IIA,,24.2,32.6,,,,,,
+PX-077,26-03-2026,Mixta,IIA,No,20.7,28.0,,,Ninguna,Grado 0,,18
+PX-077,12-05-2026,Mixta,IIA,No,16.0,21.7,Enfermedad estable,12-05-2026,Ninguna,Grado 0,,17
+PX-077,22-06-2026,Mixta,IIA,No,11.6,15.7,,,Ninguna,Grado 0,,15
+PX-077,10-08-2026,Mixta,IIA,No,8.2,11.0,Respuesta parcial,10-08-2026,Ninguna,Grado 0,,18
+PX-077,20-09-2026,Mixta,IIA,No,,6.4,,,Ninguna,Grado 0,,15
+PX-078,27-11-2025,Placa,IB,,13.9,18.8,,,,,,
+PX-078,04-01-2026,Placa,IB,No,14.5,19.6,,,Ninguna,Grado 0,,14
+PX-078,11-02-2026,Placa,IB,No,13.4,18.0,,,Ninguna,Grado 0,,14
+PX-078,31-03-2026,Placa,IB,No,10.4,14.1,,,Dermatitis alérgica de contacto,Grado 2,Reducción de frecuencia,17
+PX-078,19-05-2026,Placa,IB,Sí,15.0,20.3,Progresión,19-05-2026,Ninguna,Grado 0,,18
+PX-078,26-06-2026,Placa,IB,No,14.6,19.7,,,Ninguna,Grado 0,,14
+PX-078,12-08-2026,Placa,IB,No,11.7,15.7,Enfermedad estable,12-08-2026,Ninguna,Grado 0,,17
+PX-079,20-04-2026,Mixta,IA,,9.2,12.4,,,,,,
+PX-079,03-06-2026,Mixta,IA,No,9.8,13.3,,,Ninguna,Grado 0,,16
+PX-079,17-07-2026,Mixta,IA,No,9.0,12.2,Enfermedad estable,17-07-2026,Ninguna,Grado 0,,16
+PX-079,03-09-2026,Mixta,IA,No,7.9,10.7,,,Ninguna,Grado 0,,17
+PX-079,11-10-2026,Mixta,IA,No,8.7,11.8,Enfermedad estable,11-10-2026,Ninguna,Grado 0,,14
+PX-080,18-02-2026,Eritrodermia,IVA1,,85,118.0,,,,,,
+PX-080,29-03-2026,Eritrodermia,IVA1,No,85,117.5,,,Ninguna,Grado 0,,14
+PX-080,11-05-2026,Eritrodermia,IVA1,No,85,116.9,,,Ninguna,Grado 0,,15
+PX-080,27-06-2026,Eritrodermia,IVA1,No,85.3,115.2,,,Ninguna,Grado 0,,17
+PX-080,05-08-2026,Eritrodermia,IVA1,No,85,121.4,Enfermedad estable,05-08-2026,Ninguna,Grado 0,,14
+PX-080,18-09-2026,Eritrodermia,IVA1,No,85,123.4,,,Ninguna,Grado 0,,16
+PX-081,04-10-2025,Mixta,IIA,,21.5,29.1,,,,,,
+PX-081,13-11-2025,Mixta,IIA,No,21.8,29.4,,,Ninguna,Grado 0,,
+PX-081,24-12-2025,Mixta,IIA,No,20.5,27.7,,,Ninguna,Grado 0,,
+PX-081,08-02-2026,Mixta,IIA,No,22.6,30.4,,,Ninguna,Grado 0,,
+PX-081,24-03-2026,Mixta,IIA,No,22.6,30.4,Enfermedad estable,24-03-2026,Ninguna,Grado 0,,
+PX-081,02-05-2026,Mixta,IIA,No,22.1,29.8,,,Ninguna,Grado 0,,
+PX-081,13-06-2026,Mixta,IIA,No,23.2,31.4,Enfermedad estable,13-06-2026,Ninguna,Grado 0,,
+PX-081,12-09-2026,Mixta,IIA,No,20.5,27.8,,,Dermatitis alérgica de contacto,Grado 1,Ninguna,
+PX-081,27-10-2026,Mixta,IIA,No,22.6,30.5,Enfermedad estable,27-10-2026,Ninguna,Grado 0,,
+PX-082,22-11-2025,Mixta,IB,,27.0,36.4,,,,,,
+PX-082,09-01-2026,Mixta,IB,No,20.2,27.3,,,Ninguna,Grado 0,,17
+PX-082,17-02-2026,Mixta,IB,No,18.3,24.7,Enfermedad estable,17-02-2026,Ninguna,Grado 0,,14
+PX-082,31-03-2026,Mixta,IB,No,14.7,19.8,,,Ninguna,Grado 0,,15
+PX-082,18-05-2026,Mixta,IB,No,9.7,13.1,Respuesta parcial,18-05-2026,Ninguna,Grado 0,,17
+PX-082,03-07-2026,Mixta,IB,No,5.1,6.9,,,Ninguna,Grado 0,,16
+PX-083,12-03-2026,Mancha (patch),IA,,2.8,3.7,,,,,,
+PX-083,19-04-2026,Mancha (patch),IA,No,2.5,3.4,,,Ninguna,Grado 0,,
+PX-083,04-06-2026,Mancha (patch),IA,No,2.5,3.4,,,Hiperpigmentación,Grado 1,Ninguna,
+PX-083,20-07-2026,Mancha (patch),IA,No,2.4,3.2,,,Ninguna,Grado 0,,
+PX-083,31-08-2026,Mancha (patch),IA,No,2.8,3.7,Enfermedad estable,31-08-2026,Ninguna,Grado 0,,
+PX-083,09-10-2026,Mancha (patch),IA,No,2.8,3.8,,,Dermatitis alérgica de contacto,Grado 1,Ninguna,
+PX-084,04-03-2026,Eritrodermia,IVA1,,87.3,117.8,,,,,,
+PX-084,17-04-2026,Eritrodermia,IVA1,No,68.6,92.6,,,Ninguna,Grado 0,,16
+PX-084,01-06-2026,Eritrodermia,IVA1,No,64.4,87.0,Enfermedad estable,01-06-2026,Ninguna,Grado 0,,16
+PX-084,11-07-2026,Eritrodermia,IVA1,No,41.7,56.3,,,Ninguna,Grado 0,,14
+PX-084,20-08-2026,Eritrodermia,IVA1,No,33.7,45.5,Respuesta parcial,20-08-2026,Ninguna,Grado 0,,14
+PX-084,30-09-2026,Eritrodermia,IVA1,No,28.1,37.9,,,Dermatitis irritativa,Grado 2,Reducción de frecuencia,15
+PX-085,12-03-2026,Mancha (patch),IA,,7.7,10.4,,,,,,
+PX-085,23-04-2026,Mancha (patch),IA,No,7.0,9.4,,,Ninguna,Grado 0,,
+PX-085,08-06-2026,Mancha (patch),IA,No,7.6,10.3,Enfermedad estable,08-06-2026,Ninguna,Grado 0,,
+PX-085,23-07-2026,Mancha (patch),IA,No,7.6,10.3,,,Ninguna,Grado 0,,
+PX-085,01-09-2026,Mancha (patch),IA,No,8.0,10.8,Enfermedad estable,01-09-2026,Dermatitis irritativa,Grado 1,Ninguna,
+PX-086,04-11-2025,Placa,IB,,41.9,56.5,,,,,,
+PX-086,20-12-2025,Placa,IB,No,40.6,54.8,,,Ninguna,Grado 0,,
+PX-086,04-02-2026,Placa,IB,No,43.3,58.5,Enfermedad estable,04-02-2026,Ninguna,Grado 0,,
+PX-086,15-03-2026,Placa,IB,No,34.3,46.3,,,Ninguna,Grado 0,,
+PX-086,29-04-2026,Placa,IIB,Sí,46.0,62.1,Progresión,29-04-2026,Ninguna,Grado 0,,
+PX-086,09-06-2026,Placa,IIB,No,43.7,,,,Ninguna,Grado 0,,
+PX-086,26-07-2026,Placa,IIB,No,41.6,56.2,Enfermedad estable,26-07-2026,Ninguna,Grado 0,,
+PX-086,26-10-2026,Placa,IIB,No,45.1,60.9,,,Ninguna,Grado 0,,
+PX-087,08-02-2026,Placa,IA,,6.1,8.3,,,,,,
+PX-087,21-03-2026,Placa,IA,No,5.4,7.4,,,Ninguna,Grado 0,,15
+PX-087,05-05-2026,Placa,IA,No,4.4,5.9,Enfermedad estable,05-05-2026,Ninguna,Grado 0,,16
+PX-087,23-06-2026,Placa,IA,No,3.1,4.1,,,Foliculitis o infección,Grado 1,Ninguna,18
+PX-087,03-08-2026,Placa,IA,No,2.2,2.9,Respuesta parcial,03-08-2026,Ninguna,Grado 0,,15
+PX-087,19-09-2026,Placa,IA,No,2.2,3.0,,,Ninguna,Grado 0,,17
+PX-088,09-08-2025,Tumor,IIB,,57.2,77.1,,,,,,
+PX-088,21-09-2025,Tumor,IIB,No,48.5,65.5,,,Ninguna,Grado 0,,15
+PX-088,29-10-2025,Tumor,IIB,No,38.2,51.6,,,Ninguna,Grado 0,,14
+PX-088,10-12-2025,Tumor,IIB,No,33.9,45.7,,,Ninguna,Grado 0,,15
+PX-088,19-01-2026,Tumor,IIB,No,24.9,33.6,Respuesta parcial,19-01-2026,Ninguna,Grado 0,,14
+PX-088,27-02-2026,Tumor,IIB,No,20.1,27.0,,,Ninguna,Grado 0,,14
+PX-088,12-04-2026,Tumor,IIB,No,20.6,27.7,Respuesta parcial,12-04-2026,Ninguna,Grado 0,,16
+PX-088,20-05-2026,Tumor,IIB,No,21.4,28.8,,,Ninguna,Grado 0,,14
+PX-088,01-07-2026,Tumor,IIB,No,19.9,26.8,Respuesta parcial,01-07-2026,Hiperpigmentación,Grado 1,Ninguna,15
+PX-088,09-08-2026,Tumor,IIB,No,19.7,26.5,,,Ninguna,Grado 0,,14
+PX-088,21-09-2026,Tumor,IIB,No,20.7,27.9,Respuesta parcial,21-09-2026,Dermatitis irritativa,Grado 1,Ninguna,15
+PX-089,12-02-2026,Mancha (patch),IA,,3.0,4.1,,,,,,
+PX-089,23-03-2026,Mancha (patch),IA,No,3.1,4.3,,,Ninguna,Grado 0,,14
+PX-089,03-05-2026,Mancha (patch),IA,No,3.4,4.6,,,Ninguna,Grado 0,,15
+PX-089,20-06-2026,Mancha (patch),IA,No,3.3,4.5,,,Ninguna,Grado 0,,17
+PX-089,08-08-2026,Mancha (patch),IA,No,3.7,,Enfermedad estable,08-08-2026,Ninguna,Grado 0,,18
+PX-090,08-03-2026,Placa,IB,,20.3,27.5,,,,,,
+PX-090,22-04-2026,Placa,IB,No,17.7,23.9,,,Ninguna,Grado 0,,16
+PX-090,04-06-2026,Placa,IB,No,15.1,20.4,Enfermedad estable,04-06-2026,Ninguna,Grado 0,,15
+PX-090,16-07-2026,Placa,IB,No,11.0,14.8,,,Dermatitis irritativa,Grado 1,Ninguna,15
+PX-090,23-08-2026,Placa,IB,No,7.4,10.0,Respuesta parcial,23-08-2026,Ninguna,Grado 0,,14
+PX-091,16-05-2026,Placa,IIA,,28.8,38.9,,,,,,
+PX-091,30-06-2026,Placa,IIA,No,23.1,31.2,,,Ninguna,Grado 0,,16
+PX-091,16-08-2026,Placa,IIA,No,17.9,24.2,Enfermedad estable,16-08-2026,Ninguna,Grado 0,,17
+PX-091,01-10-2026,Placa,IIA,No,,20.3,,,Ninguna,Grado 0,,16
+PX-092,14-04-2026,Mixta,IB,,23.3,31.5,,,,,,
+PX-092,02-06-2026,Mixta,IB,No,20.5,27.7,,,Ninguna,Grado 0,,
+PX-092,19-07-2026,Mixta,IB,No,14.5,19.6,Enfermedad estable,19-07-2026,Ninguna,Grado 0,,
+PX-093,20-12-2025,Placa,IB,,41.7,56.3,,,,,,
+PX-093,27-01-2026,Placa,IB,No,36.9,49.8,,,Ninguna,Grado 0,,14
+PX-093,16-03-2026,Placa,IB,No,31.6,42.7,Enfermedad estable,16-03-2026,Ninguna,Grado 0,,17
+PX-093,26-04-2026,Placa,IB,No,22.1,29.8,,,Ninguna,Grado 0,,15
+PX-093,05-06-2026,Placa,IB,No,15.9,21.4,Respuesta parcial,05-06-2026,Dermatitis irritativa,Grado 1,Ninguna,14
+PX-093,14-07-2026,Placa,IB,No,15.0,20.2,,,Ninguna,Grado 0,,14
+PX-093,30-08-2026,Placa,IB,No,15.3,20.6,Respuesta parcial,30-08-2026,Ninguna,Grado 0,,17
+PX-093,09-10-2026,Placa,IB,No,13.7,18.5,,,Ninguna,Grado 0,,14
+PX-094,06-12-2025,Mancha (patch),IA,,7.9,10.7,,,,,,
+PX-094,18-01-2026,Mancha (patch),IA,No,8.0,10.8,,,Ninguna,Grado 0,,15
+PX-094,28-02-2026,Mancha (patch),IA,No,8.8,12.1,,,Ninguna,Grado 0,,15
+PX-094,16-04-2026,Mancha (patch),IA,No,8.7,11.8,,,Ninguna,Grado 0,,17
+PX-094,24-05-2026,Mancha (patch),IA,No,8.8,12.9,Enfermedad estable,24-05-2026,Ninguna,Grado 0,,14
+PX-094,02-07-2026,Mancha (patch),IA,No,8.8,12.8,,,Ninguna,Grado 0,,14
+PX-094,15-08-2026,Mancha (patch),IIB,Sí,8.8,15.0,Progresión,15-08-2026,Ninguna,Grado 0,,16
+PX-094,03-10-2026,Mancha (patch),IIB,No,8.8,16.8,,,Ninguna,Grado 0,,18
+PX-094,14-11-2026,Mancha (patch),IIB,Sí,8.8,18.6,Progresión,14-11-2026,Ninguna,Grado 0,,15
+PX-095,11-05-2026,Placa,IA,,8.2,11.2,,,,,,
+PX-095,21-06-2026,Placa,IA,No,8.2,11.1,,,Ninguna,Grado 0,,15
+PX-095,02-08-2026,Placa,IA,No,7.2,9.8,,,Ninguna,Grado 0,,15
+PX-095,09-09-2026,Placa,IA,No,8.0,10.8,,,Ninguna,Grado 0,,14
+PX-095,24-10-2026,Placa,IA,No,7.9,10.7,Enfermedad estable,24-10-2026,Dermatitis irritativa,Grado 1,Ninguna,16
+PX-096,23-03-2026,Mixta,IIA,,17.5,23.6,,,,,,
+PX-096,11-05-2026,Mixta,IIA,No,20.2,27.2,,,Ninguna,Grado 0,,
+PX-096,22-06-2026,Mixta,IIA,No,15.9,21.5,Enfermedad estable,22-06-2026,Ninguna,Grado 0,,
+PX-096,10-08-2026,Mixta,IIA,No,18.4,24.8,,,Ninguna,Grado 0,,
+PX-097,29-03-2026,Mixta,IIA,,10.6,14.3,,,,,,
+PX-097,11-05-2026,Mixta,IIA,No,9.3,12.5,,,Ninguna,Grado 0,,
+PX-097,19-06-2026,Mixta,IIA,No,7.4,10.1,,,Ninguna,Grado 0,,
+PX-097,06-08-2026,Mixta,IIA,No,5.7,7.7,,,Ninguna,Grado 0,,
+PX-098,03-11-2025,Mancha (patch),IA,,6.6,8.9,,,,,,
+PX-098,17-12-2025,Mancha (patch),IA,No,6.1,8.3,,,Ninguna,Grado 0,,16
+PX-098,02-02-2026,Mancha (patch),IA,No,6.4,8.6,Enfermedad estable,02-02-2026,Ninguna,Grado 0,,17
+PX-098,20-03-2026,Mancha (patch),IA,No,6.8,9.2,,,Ninguna,Grado 0,,16
+PX-098,27-04-2026,Mancha (patch),IA,No,6.4,8.5,Enfermedad estable,27-04-2026,Dermatitis alérgica de contacto,Grado 2,Reducción de frecuencia,14
+PX-098,05-06-2026,Mancha (patch),IA,No,6.3,8.4,,,Ninguna,Grado 0,,14
+PX-098,16-07-2026,Mancha (patch),IA,No,7.2,9.7,Enfermedad estable,16-07-2026,Ninguna,Grado 0,,15
+PX-098,09-10-2026,Mancha (patch),IA,No,6.4,8.5,,,Ninguna,Grado 0,,30
+PX-099,24-09-2025,Placa,IIA,,26.1,35.2,,,,,,
+PX-099,01-11-2025,Placa,IIA,No,21.8,29.4,,,Ninguna,Grado 0,,14
+PX-099,17-12-2025,Placa,IIA,No,18.2,24.6,,,Ninguna,Grado 0,,16
+PX-099,04-02-2026,Placa,IIA,No,12.5,16.9,,,Ninguna,Grado 0,,18
+PX-099,25-03-2026,Placa,IIA,No,8.9,12.0,Respuesta parcial,25-03-2026,Ninguna,Grado 0,,18
+PX-099,10-05-2026,Placa,IIA,No,8.3,11.3,,,Ninguna,Grado 0,,16
+PX-099,18-06-2026,Placa,IIA,No,8.9,11.9,Respuesta parcial,18-06-2026,Ninguna,Grado 0,,14
+PX-099,28-07-2026,Placa,IIA,No,9.5,12.7,,,Ninguna,Grado 0,,14
+PX-099,09-09-2026,Placa,IIA,No,9.1,12.2,Respuesta parcial,09-09-2026,Ninguna,Grado 0,,15
+PX-100,27-04-2026,Mancha (patch),IA,,6.7,9.0,,,,,,
+PX-100,09-06-2026,Mancha (patch),IA,No,7.0,9.5,,,Ninguna,Grado 0,,15
+PX-100,26-07-2026,Mancha (patch),IA,No,6.7,9.0,Enfermedad estable,26-07-2026,Ninguna,Grado 0,,17
+PX-100,04-09-2026,Mancha (patch),IA,No,5.9,8.0,,,Ninguna,Grado 0,,14
+PX-100,21-10-2026,Mancha (patch),IA,No,7.1,9.6,Enfermedad estable,21-10-2026,Ninguna,Grado 0,,17
+PX-101,14-01-2026,Eritrodermia,IIIA,,67.5,91.1,,,,,,
+PX-101,25-02-2026,Eritrodermia,IIIA,No,78.7,106.2,,,Ninguna,Grado 0,,15
+PX-101,04-04-2026,Eritrodermia,IIIA,No,64.2,86.7,,,Ninguna,Grado 0,,14
+PX-101,15-05-2026,Eritrodermia,IIIA,No,67.4,90.9,,,Ninguna,Grado 0,,15
+PX-101,01-07-2026,Eritrodermia,IIIA,No,65.0,87.7,Enfermedad estable,01-07-2026,Ninguna,Grado 0,,17
+PX-101,11-08-2026,Eritrodermia,IIIA,No,67.0,90.4,,,Dermatitis irritativa,Grado 3,Suspensión temporal,15
+PX-101,29-09-2026,Eritrodermia,IIIA,No,56.6,76.3,Enfermedad estable,29-09-2026,Ninguna,Grado 0,,18
+PX-102,01-12-2025,Mixta,IIA,,22.3,30.1,,,,,,
+PX-102,19-01-2026,Mixta,IIA,No,19.1,25.8,,,Ninguna,Grado 0,,18
+PX-102,07-03-2026,Mixta,IIA,No,14.8,20.0,Enfermedad estable,07-03-2026,Ninguna,Grado 0,,17
+PX-102,17-04-2026,Mixta,IIA,No,10.7,14.5,,,Ninguna,Grado 0,,15
+PX-102,05-06-2026,Mixta,IIA,No,7.5,10.2,Respuesta parcial,05-06-2026,Ninguna,Grado 0,,18
+PX-102,16-07-2026,Mixta,IIA,No,,5.9,,,Ninguna,Grado 0,,15
+PX-103,06-12-2025,Placa,IB,,13.9,18.7,,,,,,
+PX-103,13-01-2026,Placa,IB,No,14.5,19.5,,,Ninguna,Grado 0,,14
+PX-103,20-02-2026,Placa,IB,No,13.4,18.0,,,Ninguna,Grado 0,,14
+PX-103,09-04-2026,Placa,IB,No,10.4,14.1,,,Dermatitis alérgica de contacto,Grado 2,Reducción de frecuencia,17
+PX-103,28-05-2026,Placa,IB,Sí,15.0,20.2,Progresión,28-05-2026,Ninguna,Grado 0,,18
+PX-103,05-07-2026,Placa,IB,No,14.6,19.6,,,Ninguna,Grado 0,,14
+PX-103,21-08-2026,Placa,IB,No,11.6,15.7,Enfermedad estable,21-08-2026,Ninguna,Grado 0,,17
+PX-104,21-05-2026,Mixta,IA,,9.0,12.2,,,,,,
+PX-104,04-07-2026,Mixta,IA,No,9.7,13.1,,,Ninguna,Grado 0,,16
+PX-104,17-08-2026,Mixta,IA,No,8.9,12.0,Enfermedad estable,17-08-2026,Ninguna,Grado 0,,16
+PX-104,04-10-2026,Mixta,IA,No,7.8,10.5,,,Ninguna,Grado 0,,17
+PX-104,11-11-2026,Mixta,IA,No,8.5,11.5,Enfermedad estable,11-11-2026,Ninguna,Grado 0,,14
+PX-105,25-01-2026,Eritrodermia,IVA1,,100,143.4,,,,,,
+PX-105,05-03-2026,Eritrodermia,IVA1,No,100,142.9,,,Ninguna,Grado 0,,14
+PX-105,17-04-2026,Eritrodermia,IVA1,No,100,142.0,,,Ninguna,Grado 0,,15
+PX-105,03-06-2026,Eritrodermia,IVA1,No,100.0,140.0,,,Ninguna,Grado 0,,17
+PX-105,12-07-2026,Eritrodermia,IVA1,No,100,147.6,Enfermedad estable,12-07-2026,Ninguna,Grado 0,,14
+PX-105,25-08-2026,Eritrodermia,IVA1,No,100,149.9,,,Ninguna,Grado 0,,16
+PX-106,09-11-2025,Mixta,IB,,12.3,16.6,,,,,,
+PX-106,23-12-2025,Mixta,IB,No,10.7,14.4,,,Ninguna,Grado 0,,
+PX-106,06-02-2026,Mixta,IB,No,8.1,10.9,Enfermedad estable,06-02-2026,Foliculitis o infección,Grado 1,Ninguna,
+PX-106,21-03-2026,Mixta,IB,No,6.8,9.2,,,Ninguna,Grado 0,,
+PX-106,30-04-2026,Mixta,IB,No,4.4,5.9,Respuesta parcial,30-04-2026,Ninguna,Grado 0,,
+PX-106,15-06-2026,Mixta,IB,No,4.5,6.1,,,Ninguna,Grado 0,,
+PX-106,28-07-2026,Mixta,IB,No,4.2,5.7,Respuesta parcial,28-07-2026,Ninguna,Grado 0,,
+PX-106,12-09-2026,Mixta,IB,No,4.7,6.3,,,Ninguna,Grado 0,,
+PX-106,25-10-2026,Mixta,IB,No,4.1,5.5,Respuesta parcial,25-10-2026,Ninguna,Grado 0,,
+PX-107,17-04-2026,Mancha (patch),IB,,32.1,43.3,,,,,,
+PX-107,26-05-2026,Mancha (patch),IB,No,24.5,33.0,,,Ninguna,Grado 0,,
+PX-107,13-07-2026,Mancha (patch),IB,No,23.3,31.4,Enfermedad estable,13-07-2026,Dermatitis irritativa,Grado 3,Suspensión temporal,
+PX-107,25-08-2026,Mancha (patch),IB,No,15.8,21.4,,,Ninguna,Grado 0,,
+PX-107,08-10-2026,Mancha (patch),IB,No,10.9,14.7,Respuesta parcial,08-10-2026,Ninguna,Grado 0,,
+PX-108,31-03-2026,Mixta,IIA,,22.4,30.3,,,,,,
+PX-108,18-05-2026,Mixta,IIA,No,24.5,33.0,,,Úlceras o ampollas,Grado 2,Reducción de frecuencia,17
+PX-108,29-06-2026,Mixta,IIA,No,26.3,35.4,Enfermedad estable,29-06-2026,Dermatitis alérgica de contacto,Grado 1,Ninguna,15
+PX-108,09-08-2026,Mixta,IIA,No,24.9,33.6,,,Ninguna,Grado 0,,15
+PX-108,24-09-2026,Mixta,IIA,No,22.2,30.0,Enfermedad estable,24-09-2026,Ninguna,Grado 0,,16
+PX-109,29-08-2025,Mancha (patch),IB,,29.0,39.1,,,,,,
+PX-109,17-10-2025,Mancha (patch),IB,No,33.1,44.7,,,Ninguna,Grado 0,,
+PX-109,03-12-2025,Mancha (patch),IB,No,26.3,35.5,Enfermedad estable,03-12-2025,Ninguna,Grado 0,,
+PX-109,20-01-2026,Mancha (patch),IB,No,28.0,37.8,,,Ninguna,Grado 0,,
+PX-109,09-03-2026,Mancha (patch),IB,No,26.8,36.3,Enfermedad estable,09-03-2026,Ninguna,Grado 0,,
+PX-109,29-05-2026,Mancha (patch),IB,No,31.9,43.1,,,Ninguna,Grado 0,,
+PX-109,12-07-2026,Mancha (patch),IB,No,28.5,38.4,Enfermedad estable,12-07-2026,Ninguna,Grado 0,,
+PX-109,11-10-2026,Mancha (patch),IB,No,28.2,38.1,,,Ninguna,Grado 0,,
+PX-110,09-12-2025,Mancha (patch),IB,,41.1,55.4,,,,,,
+PX-110,24-01-2026,Mancha (patch),IB,No,45.2,61.1,,,Ninguna,Grado 0,,
+PX-110,09-03-2026,Mancha (patch),IB,No,42.1,56.9,Enfermedad estable,09-03-2026,Úlceras o ampollas,Grado 2,Reducción de frecuencia,
+PX-110,23-04-2026,Mancha (patch),IB,No,39.2,53.0,,,Dermatitis irritativa,Grado 1,Ninguna,
+PX-110,10-06-2026,Mancha (patch),IB,No,40.9,55.2,Enfermedad estable,10-06-2026,Ninguna,Grado 0,,
+PX-110,31-08-2026,Mancha (patch),IB,No,38.2,51.5,,,Ninguna,Grado 0,,
+PX-110,16-10-2026,Mancha (patch),IB,No,41.6,56.2,Enfermedad estable,16-10-2026,Ninguna,Grado 0,,
+PX-111,02-08-2025,Placa,IB,,17.7,23.9,,,,,,
+PX-111,13-09-2025,Placa,IB,No,15.3,20.6,,,Ninguna,Grado 0,,
+PX-111,27-10-2025,Placa,IB,No,13.3,17.9,Enfermedad estable,27-10-2025,Ninguna,Grado 0,,
+PX-111,12-12-2025,Placa,IB,No,9.5,12.8,,,Ninguna,Grado 0,,
+PX-111,24-01-2026,Placa,IB,No,6.4,8.7,Respuesta parcial,24-01-2026,Ninguna,Grado 0,,
+PX-111,05-03-2026,Placa,IB,No,6.3,8.6,,,Hiperpigmentación,Grado 1,Ninguna,
+PX-111,20-04-2026,Placa,IB,No,6.0,8.1,Respuesta parcial,20-04-2026,Ninguna,Grado 0,,
+PX-111,04-06-2026,Placa,IB,No,6.4,8.7,,,Ninguna,Grado 0,,
+PX-111,13-07-2026,Placa,IB,No,5.8,7.8,Respuesta parcial,13-07-2026,Ninguna,Grado 0,,
+PX-111,22-08-2026,Placa,IB,No,6.1,8.2,,,Ninguna,Grado 0,,
+PX-111,06-10-2026,Placa,IB,No,6.3,8.6,Respuesta parcial,06-10-2026,Ninguna,Grado 0,,
+PX-112,13-01-2026,Mancha (patch),IB,,10.4,14.0,,,,,,
+PX-112,26-02-2026,Mancha (patch),IB,No,10.2,13.7,,,Ninguna,Grado 0,,16
+PX-112,16-04-2026,Mancha (patch),IB,No,12.1,16.4,Enfermedad estable,16-04-2026,Dermatitis alérgica de contacto,Grado 2,Reducción de frecuencia,18
+PX-112,02-06-2026,Mancha (patch),IB,No,10.7,14.4,,,Dermatitis irritativa,Grado 2,Reducción de frecuencia,17
+PX-112,13-07-2026,Mancha (patch),IB,No,10.7,14.4,Enfermedad estable,13-07-2026,Ninguna,Grado 0,,15
+PX-112,27-08-2026,Mancha (patch),IB,No,10.2,13.8,,,Ninguna,Grado 0,,16
+PX-112,07-10-2026,Mancha (patch),IB,No,9.6,13.0,Enfermedad estable,07-10-2026,Foliculitis o infección,Grado 1,Ninguna,15
+PX-113,23-11-2025,Tumor,IIB,,38.6,52.1,,,,,,
+PX-113,05-01-2026,Tumor,IIB,No,32.0,43.2,,,Ninguna,Grado 0,,
+PX-113,17-02-2026,Tumor,IIB,No,25.3,34.2,Enfermedad estable,17-02-2026,Ninguna,Grado 0,,
+PX-113,07-04-2026,Tumor,IIB,No,21.7,29.3,,,Ninguna,Grado 0,,
+PX-113,19-05-2026,Tumor,IIB,No,13.6,18.3,Respuesta parcial,19-05-2026,Ninguna,Grado 0,,
+PX-113,26-06-2026,Tumor,IIB,No,8.2,11.0,,,Ninguna,Grado 0,,
+PX-113,11-08-2026,Tumor,IIB,No,2.3,3.1,Respuesta parcial,11-08-2026,Ninguna,Grado 0,,
+PX-113,24-09-2026,Tumor,IIB,No,0.0,0.0,,,Dermatitis irritativa,Grado 2,Reducción de frecuencia,
+PX-113,01-11-2026,Tumor,IIB,No,0.0,0.0,Respuesta completa,01-11-2026,Ninguna,Grado 0,,
+PX-114,17-04-2026,Mancha (patch),IA,,2.8,3.9,,,,,,
+PX-114,31-05-2026,Mancha (patch),IA,No,2.4,3.3,,,Ninguna,Grado 0,,
+PX-114,18-07-2026,Mancha (patch),IA,No,2.0,2.7,Enfermedad estable,18-07-2026,Dermatitis irritativa,Grado 2,Reducción de frecuencia,
+PX-114,01-09-2026,Mancha (patch),IA,No,1.5,2.1,,,Dermatitis irritativa,Grado 1,Ninguna,
+PX-114,09-10-2026,Mancha (patch),IA,No,1.1,1.5,Respuesta parcial,09-10-2026,Ninguna,Grado 0,,
+PX-115,30-01-2026,Tumor,IVA1,,85.1,114.8,,,,,,
+PX-115,19-03-2026,Tumor,IVA1,No,68.6,92.6,,,Ninguna,Grado 0,,
+PX-115,30-04-2026,Tumor,IVA1,No,55.8,75.3,Enfermedad estable,30-04-2026,Ninguna,Grado 0,,
+PX-115,16-06-2026,Tumor,IVA1,No,42.2,57.1,,,Dermatitis alérgica de contacto,Grado 2,Reducción de frecuencia,
+PX-115,29-07-2026,Tumor,IVA1,No,28.9,39.0,Respuesta parcial,29-07-2026,Ninguna,Grado 0,,
+PX-115,13-09-2026,Tumor,IVA1,No,32.1,43.4,,,Dermatitis irritativa,Grado 2,Reducción de frecuencia,
+PX-115,27-10-2026,Tumor,IVA1,No,31.7,42.9,Respuesta parcial,27-10-2026,Ninguna,Grado 0,,
